@@ -1,1 +1,2 @@
-Welcome to the reading-vimrc wiki!
+- [公式ページ](http://vim-jp.org/reading-vimrc/)
+- [リクエスト](Request) - 読みたいvimrcのリクエストはこちらから
