@@ -1,0 +1,18 @@
+## 読みたいvimrcリクエストリスト
+- 今後読みたい/読んで欲しい vimrc をリストアップ/共有します。
+- **誰でも自由に追加できます。**
+- 自薦/他薦は問いません。
+- リクエスト者の欄は省略可能です。
+  - が、過去の履歴から編集者の特定は可能なので注意。
+- ネタが尽きた時に概ね上から順に使います。
+- 普段は、前回読まれた人が参加していた場合、次回はその人のリクエストが優先されます。
+- 読まれた vimrc は順次リストから削除します。
+
+## リスト
+
+誰のvimrc? | URL                                                             | 登録時点の行数(参考値) | リクエスト者
+---------- | --------------------------------------------------------------- | ---------------------- | ------------
+tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc             | 1080                   | thinca
+guyon      | https://github.com/guyon/configs/blob/master/.vimrc             | 981                    | thinca
+sorah      | https://github.com/sorah/config/blob/master/vim/dot.vimrc       | 828                    | thinca
+...        | ...             | ...                   | ...
