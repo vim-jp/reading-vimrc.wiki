@@ -15,4 +15,5 @@
 tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc             | 1080                   | thinca |
 guyon      | https://github.com/guyon/configs/blob/master/.vimrc             | 981                    | thinca |
 sorah      | https://github.com/sorah/config/blob/master/vim/dot.vimrc       | 828                    | thinca |
+tpope      | https://github.com/tpope/tpope/blob/master/.vimrc       | 619                    | osyo-manga | vim-pathogen の作者、1年前のもの
 ...        | ...             | ...                   | ... |
