@@ -13,12 +13,15 @@
 
 ## リスト
 
-誰のvimrc? | URL                                                             | 登録時点の行数(参考値) | リクエスト者 | 備考
----------- | --------------------------------------------------------------- | ---------------------- | ------------ | ----
-tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc             | 1080                   | thinca |
-guyon      | https://github.com/guyon/configs/blob/master/.vimrc             | 981                    | thinca |
-sorah      | https://github.com/sorah/config/blob/master/vim/dot.vimrc       | 828                    | thinca |
-tpope      | https://github.com/tpope/tpope/blob/master/.vimrc       | 619                    | osyo-manga | vim-pathogen の作者 1年前のもの
-jceb      | https://github.com/jceb/vimrc/tree/master/config       | 測定不能                    | osyo-manga |  vim-orgmode の作者 vimrc が分割されている
-Lokaltog      | https://github.com/Lokaltog/vimfiles/tree/develop/config       | 測定不能                    | osyo-manga |   vim-powerline の作者 vimrc が分割されている
-...        | ...             | ...                   | ... |
+誰のvimrc? | URL                                                                 | 登録時点の行数(参考値) | リクエスト者 | 備考
+---------- | ------------------------------------------------------------------- | ---------------------- | ------------ | ----
+tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc                 | 1080                   | thinca       |
+guyon      | https://github.com/guyon/configs/blob/master/.vimrc                 | 981                    | thinca       |
+sorah      | https://github.com/sorah/config/blob/master/vim/dot.vimrc           | 828                    | thinca       |
+tpope      | https://github.com/tpope/tpope/blob/master/.vimrc                   | 619                    | osyo-manga   | vim-pathogen の作者 1年前のもの
+jceb       | https://github.com/jceb/vimrc/tree/master/config                    | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
+Lokaltog   | https://github.com/Lokaltog/vimfiles/tree/develop/config            | 測定不能               | osyo-manga   | vim-powerline の作者 vimrc が分割されている
+kana       | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc   | 2986                   | thinca       |
+tyru       | https://github.com/tyru/dotfiles/blob/master/dotfiles/.vim/init.vim | 3316                   | thinca       |
+Shougo     | https://github.com/Shougo/shougo-s-github/blob/master/vim/.vimrc    | 3546                   | thinca       |
+...        | ...                                                                 | ...                    | ...          |
