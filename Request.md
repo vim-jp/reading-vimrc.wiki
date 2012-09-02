@@ -24,4 +24,5 @@ Lokaltog   | https://github.com/Lokaltog/vimfiles/tree/develop/config           
 kana       | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc   | 2986                   | thinca       |
 tyru       | https://github.com/tyru/dotfiles/blob/master/dotfiles/.vim/init.vim | 3316                   | thinca       |
 Shougo     | https://github.com/Shougo/shougo-s-github/blob/master/vim/.vimrc    | 3546                   | thinca       |
+yuroyoro   | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc             | 測定不能               | thinca       | vimrc が分割されている
 ...        | ...                                                                 | ...                    | ...          |
