@@ -25,4 +25,9 @@ kana       | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc  
 tyru       | https://github.com/tyru/dotfiles/blob/master/dotfiles/.vim/init.vim | 3316                   | thinca       |
 Shougo     | https://github.com/Shougo/shougo-s-github/blob/master/vim/.vimrc    | 3546                   | thinca       |
 yuroyoro   | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc             | 測定不能               | thinca       | vimrc が分割されている
+soh335     | https://github.com/soh335/dotfiles/blob/master/.vimrc               | 490                    | thinca       |
+hokaccha   | https://github.com/hokaccha/dotfiles/blob/master/.vimrc             | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115)
+edom18     | https://github.com/edom18/vim/blob/master/_vimrc                    | 246                    | thinca       |
+kazuph     | https://github.com/kazuph/dotfiles/blob/master/_vimrc               | 461                    | thinca       |
+yomi322    | https://github.com/yomi322/config/blob/master/dot.vimrc             | 271                    | thinca       |
 ...        | ...                                                                 | ...                    | ...          |
