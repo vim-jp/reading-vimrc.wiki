@@ -31,5 +31,5 @@ edom18     | https://github.com/edom18/vim/blob/master/_vimrc                   
 kazuph     | https://github.com/kazuph/dotfiles/blob/master/_vimrc               | 461                    | thinca       |
 yomi322    | https://github.com/yomi322/config/blob/master/dot.vimrc             | 271                    | thinca       |
 shim0mura  | https://github.com/shim0mura/dotfiles/blob/master/.vimrc            | 392                    | thinca       |
-bram       | 不明                                                                |                        | mattn        |
+
 ...        | ...                                                                 | ...                    | ...          |
