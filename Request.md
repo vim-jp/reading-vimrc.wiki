@@ -33,4 +33,5 @@ yomi322    | https://github.com/yomi322/config/blob/master/dot.vimrc            
 shim0mura  | https://github.com/shim0mura/dotfiles/blob/master/.vimrc            | 392                    | thinca       |
 wiredool   | https://github.com/wiredool/dotfiles/blob/master/.vimrc             | 361                    | thinca       |
 hrsh7th    | https://github.com/hrsh7th/dotfiles/blob/master/vim/.vimrc          | 825                    | osyo-manga   |
+hecomi     | https://github.com/hecomi/dotfiles/blob/master/.vimrc               | 863                    | osyo-manga   |
 ...        | ...                                                                 | ...                    | ...          |
