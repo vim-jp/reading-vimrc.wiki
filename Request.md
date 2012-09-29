@@ -35,5 +35,6 @@ hrsh7th    | https://github.com/hrsh7th/dotfiles/blob/master/vim/.vimrc         
 hecomi     | https://github.com/hecomi/dotfiles/blob/master/.vimrc               | 863                    | osyo-manga   |
 hamaco     | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc            | 1108                   | thinca       |
 akineko    | https://github.com/akineko/dotfiles/blob/master/.vimrc              | 618                    | thinca       |
-y-uuki     | https://github.com/y-uuki/dotfiles/blob/master/.vimrc               | 766                    | rhysd         |
+y-uuki     | https://github.com/y-uuki/dotfiles/blob/master/.vimrc               | 766                    | rhysd        |
+sgur       | https://github.com/sgur/vimrc/blob/master/vimrc                     | 2008                   | thinca       |
 ...        | ...                                                                 | ...                    | ...          |
