@@ -35,4 +35,5 @@ wiredool   | https://github.com/wiredool/dotfiles/blob/master/.vimrc            
 hrsh7th    | https://github.com/hrsh7th/dotfiles/blob/master/vim/.vimrc          | 825                    | osyo-manga   |
 hecomi     | https://github.com/hecomi/dotfiles/blob/master/.vimrc               | 863                    | osyo-manga   |
 hamaco     | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc            | 1108                   | thinca       |
+akineko    | https://github.com/akineko/dotfiles/blob/master/.vimrc              | 618                    | thinca       |
 ...        | ...                                                                 | ...                    | ...          |
