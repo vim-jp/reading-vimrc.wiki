@@ -38,4 +38,5 @@ akineko    | https://github.com/akineko/dotfiles/blob/master/.vimrc             
 y-uuki     | https://github.com/y-uuki/dotfiles/blob/master/.vimrc               | 766                    | rhysd        |
 sgur       | https://github.com/sgur/vimrc/blob/master/vimrc                     | 2008                   | thinca       |
 frah       | https://github.com/frah/dotfiles/blob/master/.vimrc                 | 1054                   | rhysd        |
+hrsh7th    | https://github.com/hrsh7th/dotfiles/blob/master/vim/.vimrc          | 825                    | thinca       |
 ...        | ...                                                                 | ...                    | ...          |
