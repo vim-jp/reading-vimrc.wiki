@@ -17,7 +17,6 @@
 ---------- | ------------------------------------------------------------------- | ---------------------- | ------------ | ----
 tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc                 | 1080                   | thinca       |
 guyon      | https://github.com/guyon/configs/blob/master/.vimrc                 | 981                    | thinca       |
-sorah      | https://github.com/sorah/config/blob/master/vim/dot.vimrc           | 828                    | thinca       |
 tpope      | https://github.com/tpope/tpope/blob/master/.vimrc                   | 619                    | osyo-manga   | vim-pathogen の作者 1年前のもの
 jceb       | https://github.com/jceb/vimrc/tree/master/config                    | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
 Lokaltog   | https://github.com/Lokaltog/vimfiles/tree/develop/config            | 測定不能               | osyo-manga   | vim-powerline の作者 vimrc が分割されている
