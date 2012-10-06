@@ -39,4 +39,5 @@ y-uuki     | https://github.com/y-uuki/dotfiles/blob/master/.vimrc              
 sgur       | https://github.com/sgur/vimrc/blob/master/vimrc                     | 2008                   | thinca       |
 frah       | https://github.com/frah/dotfiles/blob/master/.vimrc                 | 1054                   | rhysd        |
 daisuzu    | https://github.com/daisuzu/dotvim/blob/master/.vimrc                | 2307                   | thinca       |
+magicdrive | https://github.com/magicdrive/vimfiles/blob/master/vimrc            | 1636                   | thinca       |
 ...        | ...                                                                 | ...                    | ...          |
