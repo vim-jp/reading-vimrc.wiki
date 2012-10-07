@@ -40,4 +40,5 @@ sgur       | https://github.com/sgur/vimrc/blob/master/vimrc                    
 frah       | https://github.com/frah/dotfiles/blob/master/.vimrc                 | 1054                   | rhysd        |
 daisuzu    | https://github.com/daisuzu/dotvim/blob/master/.vimrc                | 2307                   | thinca       |
 magicdrive | https://github.com/magicdrive/vimfiles/blob/master/vimrc            | 1636                   | thinca       |
+NagatoPain | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc       | 6457                   | rhysd         |
 ...        | ...                                                                 | ...                    | ...          |
