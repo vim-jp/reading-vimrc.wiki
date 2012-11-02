@@ -21,7 +21,6 @@ tpope      | https://github.com/tpope/tpope/blob/master/.vimrc                  
 jceb       | https://github.com/jceb/vimrc/tree/master/config                    | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
 Lokaltog   | https://github.com/Lokaltog/vimfiles/tree/develop/config            | 測定不能               | osyo-manga   | vim-powerline の作者 vimrc が分割されている
 kana       | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc   | 2986                   | thinca       |
-tyru       | https://github.com/tyru/dotfiles/blob/master/dotfiles/.vim/init.vim | 3316                   | thinca       |
 Shougo     | https://github.com/Shougo/shougo-s-github/blob/master/vim/.vimrc    | 3546                   | thinca       |
 yuroyoro   | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc             | 測定不能               | thinca       | vimrc が分割されている
 soh335     | https://github.com/soh335/dotfiles/blob/master/.vimrc               | 490                    | thinca       |
@@ -29,7 +28,6 @@ hokaccha   | https://github.com/hokaccha/dotfiles/blob/master/.vimrc            
 edom18     | https://github.com/edom18/vim/blob/master/_vimrc                    | 246                    | thinca       |
 kazuph     | https://github.com/kazuph/dotfiles/blob/master/_vimrc               | 461                    | thinca       |
 yomi322    | https://github.com/yomi322/config/blob/master/dot.vimrc             | 271                    | thinca       |
-shim0mura  | https://github.com/shim0mura/dotfiles/blob/master/.vimrc            | 392                    | thinca       |
 wiredool   | https://github.com/wiredool/dotfiles/blob/master/.vimrc             | 361                    | thinca       |
 hrsh7th    | https://github.com/hrsh7th/dotfiles/blob/master/vim/.vimrc          | 825                    | osyo-manga   |
 hecomi     | https://github.com/hecomi/dotfiles/blob/master/.vimrc               | 863                    | osyo-manga   |
