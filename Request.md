@@ -40,4 +40,5 @@ daisuzu    | https://github.com/daisuzu/dotvim/blob/master/.vimrc               
 magicdrive | https://github.com/magicdrive/vimfiles/blob/master/vimrc            | 1636                   | thinca       |
 NagatoPain | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc       | 6457                   | rhysd         |
 mashiro | https://github.com/mashiro/dot-files/blob/master/.vimrc       | 455                   | osyo-manga         |
+Kocha | https://github.com/Kocha/dotfiles/blob/master/.vimrc       | 452                   | osyo-manga         |
 ...        | ...                                                                 | ...                    | ...          |
