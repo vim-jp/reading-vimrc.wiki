@@ -40,4 +40,5 @@ magicdrive | https://github.com/magicdrive/vimfiles/blob/master/vimrc           
 NagatoPain | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc       | 6457                   | rhysd        |
 mashiro    | https://github.com/mashiro/dot-files/blob/master/.vimrc             | 455                    | osyo-manga   |
 Kocha      | https://github.com/Kocha/dotfiles/blob/master/.vimrc                | 452                    | osyo-manga   |
+hibiki     | https://gist.github.com/4044805                                     | 1074                   | thinca       | gvimrc に全て書かれている
 ...        | ...                                                                 | ...                    | ...          |
