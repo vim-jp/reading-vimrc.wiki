@@ -15,7 +15,6 @@
 
 誰のvimrc? | URL                                                                 | 登録時点の行数(参考値) | リクエスト者 | 備考
 ---------- | ------------------------------------------------------------------- | ---------------------- | ------------ | ----
-tsukkee    | https://github.com/tsukkee/config/blob/master/vimrc                 | 1080                   | thinca       |
 guyon      | https://github.com/guyon/configs/blob/master/.vimrc                 | 981                    | thinca       |
 tpope      | https://github.com/tpope/tpope/blob/master/.vimrc                   | 619                    | osyo-manga   | vim-pathogen の作者 1年前のもの
 jceb       | https://github.com/jceb/vimrc/tree/master/config                    | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
