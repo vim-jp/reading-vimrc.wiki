@@ -36,5 +36,6 @@ Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc             
 hibiki       | https://gist.github.com/4044805                                         | 1074                   | thinca       | gvimrc に全て書かれている
 cohama       | https://github.com/cohama/.vim/blob/master/.vimrc                       | 715                    | thinca       |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
-mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd   |
+mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd        |
+itchyny      | https://github.com/itchyny/dotfiles/blob/master/.vimrc                  | 1271                   | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
