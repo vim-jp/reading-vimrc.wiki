@@ -24,7 +24,6 @@ yuroyoro     | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc          
 soh335       | https://github.com/soh335/dotfiles/blob/master/.vimrc                   | 490                    | thinca       |
 hokaccha     | https://github.com/hokaccha/dotfiles/blob/master/.vimrc                 | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115)
 edom18       | https://github.com/edom18/vim/blob/master/_vimrc                        | 246                    | thinca       |
-hecomi       | https://github.com/hecomi/dotfiles/blob/master/.vimrc                   | 863                    | osyo-manga   |
 hamaco       | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc                | 1108                   | thinca       |
 akineko      | https://github.com/akineko/dotfiles/blob/master/.vimrc                  | 618                    | thinca       |
 y-uuki       | https://github.com/y-uuki/dotfiles/blob/master/.vimrc                   | 766                    | rhysd        |
