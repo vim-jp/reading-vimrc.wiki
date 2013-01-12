@@ -37,4 +37,5 @@ cohama       | https://github.com/cohama/.vim/blob/master/.vimrc                
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
 mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd        |
 boolfool     | https://github.com/boolfool/dotfiles/blob/master/.vimrc                 | 650                    | thinca       |
+hotchpotch   | https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc           | 536                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
