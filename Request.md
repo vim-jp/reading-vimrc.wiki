@@ -39,4 +39,5 @@ mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                 
 boolfool     | https://github.com/boolfool/dotfiles/blob/master/.vimrc                 | 650                    | thinca       |
 hotchpotch   | https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc           | 536                    | thinca       |
 motemen      | https://github.com/motemen/dotfiles/blob/master/.vimrc                  | 474                    | thinca       | なぜか github からは 2 行しか見れない。raw で確認可能
+yuratomo     | https://github.com/yuratomo/dotfiles/blob/master/_vimrc                 | 445                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
