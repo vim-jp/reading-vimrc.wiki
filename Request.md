@@ -33,7 +33,6 @@ NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc    
 mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc                 | 455                    | osyo-manga   |
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
 hibiki       | https://gist.github.com/4044805                                         | 1074                   | thinca       | gvimrc に全て書かれている
-cohama       | https://github.com/cohama/.vim/blob/master/.vimrc                       | 715                    | thinca       |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
 mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd        |
 boolfool     | https://github.com/boolfool/dotfiles/blob/master/.vimrc                 | 650                    | thinca       |
