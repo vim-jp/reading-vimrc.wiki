@@ -29,7 +29,7 @@ frah         | https://github.com/frah/dotfiles/blob/master/.vimrc              
 NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        |
 mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc                 | 455                    | osyo-manga   |
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
-hibiki       | https://gist.github.com/4044805                                         | 1074                   | thinca       | gvimrc に全て書かれている
+hibiki       | https://github.com/hibiki/dotfiles/blob/master/.gvimrc                                         | 1161                  | thinca       | gvimrc に全て書かれている
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
 mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd        |
 boolfool     | https://github.com/boolfool/dotfiles/blob/master/.vimrc                 | 650                    | thinca       |
