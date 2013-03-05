@@ -31,7 +31,6 @@ mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc          
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
 mopp         | https://github.com/mopp/vimrc/blob/master/.vimrc                        | 506                    | rhysd        |
-boolfool     | https://github.com/boolfool/dotfiles/blob/master/.vimrc                 | 650                    | thinca       |
 hotchpotch   | https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc           | 536                    | thinca       |
 motemen      | https://github.com/motemen/dotfiles/blob/master/.vimrc                  | 474                    | thinca       | なぜか github からは 2 行しか見れない。raw で確認可能
 yuratomo     | https://github.com/yuratomo/dotfiles/blob/master/_vimrc                 | 445                    | thinca       |
