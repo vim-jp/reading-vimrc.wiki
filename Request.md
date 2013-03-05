@@ -37,4 +37,5 @@ yuratomo     | https://github.com/yuratomo/dotfiles/blob/master/_vimrc          
 januswel     | https://github.com/januswel/dotfiles/blob/master/.vimrc                 | 450                    | thinca       |
 kannokanno   | https://github.com/kannokanno/dotfiles/blob/master/.vimrc               | 823                    | thinca       |
 tekkoc       | https://github.com/tekkoc/dotfiles/blob/master/.vimrc                   | 1582                   | thinca       |
+vol2223      | https://github.com/vol2223/config/blob/master/dotfile/.vimrc            | 613                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
