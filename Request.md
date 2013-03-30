@@ -33,7 +33,6 @@ hotchpotch   | https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc    
 motemen      | https://github.com/motemen/dotfiles/blob/master/.vimrc                  | 474                    | thinca       | なぜか github からは 2 行しか見れない。raw で確認可能
 yuratomo     | https://github.com/yuratomo/dotfiles/blob/master/_vimrc                 | 445                    | thinca       |
 januswel     | https://github.com/januswel/dotfiles/blob/master/.vimrc                 | 450                    | thinca       |
-kannokanno   | https://github.com/kannokanno/dotfiles/blob/master/.vimrc               | 823                    | thinca       |
 tekkoc       | https://github.com/tekkoc/dotfiles/blob/master/.vimrc                   | 1582                   | thinca       |
 vol2223      | https://github.com/vol2223/config/blob/master/dotfile/.vimrc            | 613                    | thinca       |
 chenkaie     | https://github.com/chenkaie/DotFiles/blob/master/.vimrc                 | 1068                   | osyo-manga   |
