@@ -25,7 +25,7 @@ hamaco       | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc         
 y-uuki       | https://github.com/y-uuki/dotfiles/blob/master/.vimrc                   | 766                    | rhysd        |
 sgur         | https://github.com/sgur/vimrc/blob/master/vimrc                         | 2008                   | thinca       |
 frah         | https://github.com/frah/dotfiles/blob/master/.vimrc                     | 1054                   | rhysd        |
-NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        |
+NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        | 行方不明
 mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc                 | 455                    | osyo-manga   |
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
