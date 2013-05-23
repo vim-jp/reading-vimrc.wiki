@@ -34,4 +34,5 @@ motemen      | https://github.com/motemen/dotfiles/blob/master/.vimrc           
 januswel     | https://github.com/januswel/dotfiles/blob/master/.vimrc                 | 450                    | thinca       |
 terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc                  | 1641                   | osyo-manga   |
 kzy52        | https://github.com/kzy52/dotfiles/blob/master/.vimrc                    | 412                    | thinca       |
+miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
