@@ -16,6 +16,7 @@
 誰のvimrc?   | URL                                                                     | 登録時点の行数(参考値) | リクエスト者 | 備考
 ------------ | ----------------------------------------------------------------------- | ---------------------- | ------------ | ----
 jceb         | https://github.com/jceb/vimrc/tree/master/config                        | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
+kana         | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc       | 2986                   | thinca       |
 yuroyoro     | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc                 | 測定不能               | thinca       | vimrc が分割されている
 soh335       | https://github.com/soh335/dotfiles/blob/master/.vimrc                   | 490                    | thinca       |
 hokaccha     | https://github.com/hokaccha/dotfiles/blob/master/.vimrc                 | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115)
@@ -24,7 +25,7 @@ hamaco       | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc         
 y-uuki       | https://github.com/y-uuki/dotfiles/blob/master/.vimrc                   | 766                    | rhysd        |
 sgur         | https://github.com/sgur/vimrc/blob/master/vimrc                         | 2008                   | thinca       |
 frah         | https://github.com/frah/dotfiles/blob/master/.vimrc                     | 1054                   | rhysd        |
-NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        | 行方不明
+NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        | 
 mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc                 | 455                    | osyo-manga   |
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
@@ -33,5 +34,5 @@ motemen      | https://github.com/motemen/dotfiles/blob/master/.vimrc           
 januswel     | https://github.com/januswel/dotfiles/blob/master/.vimrc                 | 450                    | thinca       |
 terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc                  | 1641                   | osyo-manga   |
 kzy52        | https://github.com/kzy52/dotfiles/blob/master/.vimrc                    | 412                    | thinca       |
-miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       |
+miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       | tek_koc さんのがベース
 ...          | ...                                                                     | ...                    | ...          |
