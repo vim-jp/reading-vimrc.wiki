@@ -16,7 +16,6 @@
 誰のvimrc?   | URL                                                                     | 登録時点の行数(参考値) | リクエスト者 | 備考
 ------------ | ----------------------------------------------------------------------- | ---------------------- | ------------ | ----
 jceb         | https://github.com/jceb/vimrc/tree/master/config                        | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている
-kana         | https://github.com/kana/config/blob/master/vim/personal/dot.vimrc       | 2986                   | thinca       |
 yuroyoro     | https://github.com/yuroyoro/dotfiles/blob/master/.vimrc                 | 測定不能               | thinca       | vimrc が分割されている
 soh335       | https://github.com/soh335/dotfiles/blob/master/.vimrc                   | 490                    | thinca       |
 hokaccha     | https://github.com/hokaccha/dotfiles/blob/master/.vimrc                 | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115)
