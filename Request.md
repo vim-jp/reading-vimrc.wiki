@@ -25,7 +25,7 @@ hamaco       | https://github.com/hamaco/dotfiles/blob/master/vim/vimrc         
 y-uuki       | https://github.com/y-uuki/dotfiles/blob/master/.vimrc                   | 766                    | rhysd        |
 sgur         | https://github.com/sgur/vimrc/blob/master/vimrc                         | 2008                   | thinca       |
 frah         | https://github.com/frah/dotfiles/blob/master/.vimrc                     | 1054                   | rhysd        |
-NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        | 
+NagatoPain   | https://github.com/NagatoPain/dotfiles/blob/master/.vim/vimrc           | 6457                   | rhysd        |
 mashiro      | https://github.com/mashiro/dot-files/blob/master/.vimrc                 | 455                    | osyo-manga   |
 Kocha        | https://github.com/Kocha/dotfiles/blob/master/.vimrc                    | 452                    | osyo-manga   |
 taichouchou2 | https://github.com/taichouchou2/dotfiles/blob/master/.vim/config/.vimrc | 3339                   | thinca       |
@@ -35,4 +35,5 @@ januswel     | https://github.com/januswel/dotfiles/blob/master/.vimrc          
 terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc                  | 1641                   | osyo-manga   |
 kzy52        | https://github.com/kzy52/dotfiles/blob/master/.vimrc                    | 412                    | thinca       |
 miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       | tek_koc さんのがベース
+naoty        | https://github.com/naoty/dotfiles/blob/master/.vimrc                    | 415                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
