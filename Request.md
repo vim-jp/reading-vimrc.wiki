@@ -35,4 +35,5 @@ terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc           
 kzy52        | https://github.com/kzy52/dotfiles/blob/master/.vimrc                    | 412                    | thinca       |
 miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       | tek_koc さんのがベース
 naoty        | https://github.com/naoty/dotfiles/blob/master/.vimrc                    | 415                    | thinca       |
+bling         | https://github.com/bling/dotvim/blob/master/vimrc                        | 737                    | osyo-manga       |
 ...          | ...                                                                     | ...                    | ...          |
