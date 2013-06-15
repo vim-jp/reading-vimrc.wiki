@@ -35,6 +35,5 @@ terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc           
 miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       | tek_koc さんのがベース
 naoty        | https://github.com/naoty/dotfiles/blob/master/.vimrc                    | 415                    | thinca       |
 bling        | https://github.com/bling/dotvim/blob/master/vimrc                       | 737                    | osyo-manga   |
-Valloric     | https://github.com/Valloric/dotfiles/blob/master/vim/vimrc.vim          | 832                    | osyo-manga   | YouCompleteMe の作者
 tokuhirom    | http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1       | 541                    | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
