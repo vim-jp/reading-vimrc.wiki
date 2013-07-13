@@ -34,4 +34,5 @@ terryma      | https://github.com/terryma/dotfiles/blob/master/.vimrc           
 miio         | https://github.com/miio/dotfiles/blob/master/.vimrc                     | 753                    | thinca       | tek_koc さんのがベース
 naoty        | https://github.com/naoty/dotfiles/blob/master/.vimrc                    | 415                    | thinca       |
 tokuhirom    | http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1       | 541                    | thinca       |
+nishigori    | https://github.com/nishigori/dotfiles/blob/master/.vimrc                | 1249                   | thinca       |
 ...          | ...                                                                     | ...                    | ...          |
