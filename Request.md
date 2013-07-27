@@ -13,8 +13,8 @@
 
 ## リスト
 
-誰のvimrc?   | URL                                                                     | 登録時点の行数(参考値) | リクエスト者 | 備考
------------- | ----------------------------------------------------------------------- | ---------------------- | ------------ | ----
+誰のvimrc?   | 登録時点の行数(参考値) | リクエスト者 | 備考| URL                                                                     
+------------ | ---------------------- | ------------ | ----| ----------------------------------------------------------------------- 
 jceb         | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている| https://github.com/jceb/vimrc/tree/master/config                        
 yuroyoro     | 測定不能               | thinca       | vimrc が分割されている| https://github.com/yuroyoro/dotfiles/blob/master/.vimrc                 
 soh335       | 490                    | thinca       || https://github.com/soh335/dotfiles/blob/master/.vimrc                   
