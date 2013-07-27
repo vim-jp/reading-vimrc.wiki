@@ -35,4 +35,7 @@ naoty        | https://github.com/naoty/dotfiles/blob/master/.vimrc             
 tokuhirom    | http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1       | 541                    | thinca       |
 nishigori    | https://github.com/nishigori/dotfiles/blob/master/.vimrc                | 1249                   | thinca       |
 aCayF    | https://github.com/aCayF/.vim/blob/master/.vimrc                | 294                   | manga_osyo       |
+sjl          | https://bitbucket.org/sjl/dotfiles/src/7824a3c6c12f47c4cb44d985369236e189e4bc7a/vim/vimrc?at=default|2050|deris | bitbucketに置いてある
+spf13        | https://github.com/spf13/spf13-vim/blob/3.0/.vimrc                      | 747                    | deris        |
+emonkak      | https://github.com/emonkak/config/blob/master/vim/dot.vimrc             | 2904                   | deris        |
 ...          | ...                                                                     | ...                    | ...          |
