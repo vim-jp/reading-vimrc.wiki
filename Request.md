@@ -41,4 +41,5 @@ emonkak      | 2904                   | deris        |                          
 joedicastro  | 1649                   | deris        |                                                                                                   | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
 dsummersl    | 449                    | deris        |                                                                                                   | [リンク](https://github.com/dsummersl/dotvim/blob/master/_vimrc)
 faceleg      | 558                    | deris        |                                                                                                   | [リンク](https://github.com/faceleg/dotfiles/blob/master/configuration/vimrc)
+aereal     | 729                    | manga_osyo        |                                                                                                   | [リンク](https://github.com/aereal/dotfiles/blob/master/.vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
