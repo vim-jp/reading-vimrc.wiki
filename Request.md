@@ -38,4 +38,5 @@ dsummersl    | 449                    | deris        |                          
 faceleg      | 558                    | deris        |                                                                                                   | [リンク](https://github.com/faceleg/dotfiles/blob/master/configuration/vimrc)
 aereal       | 729                    | manga_osyo   |                                                                                                   | [リンク](https://github.com/aereal/dotfiles/blob/master/.vimrc)
 emorikawa    | 403                    | thinca       | [情報提供](http://www.reddit.com/r/vim/comments/1jleqc/looking_for_a_good_wellcommented_vimrc_with_sane/) from mattn さん | [リンク](https://github.com/emorikawa/environment/blob/master/vim/vimrc)
+udadada      | 562                    | thinca       | コメントは韓国語                                                                                  | [リンク](https://github.com/udadada/dotfiles/blob/master/vim/.vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
