@@ -39,4 +39,5 @@ emorikawa    | 403                    | thinca       | [情報提供](http://www
 udadada      | 562                    | thinca       | コメントは韓国語                                                                                  | [リンク](https://github.com/udadada/dotfiles/blob/master/vim/.vimrc)
 toupeira     | 835                    | manga_osyo   |                                                                                                   | [リンク](https://github.com/toupeira/dotfiles/blob/master/vim/vimrc)
 justinmk     | 886                    | thinca       |                                                                                                   | [リンク](https://github.com/justinmk/config/blob/master/.vimrc)
+joedicastro     | 1678                    | rhysd       | スター数が多い．海外の neobundle 勢．                                                                                                  | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
