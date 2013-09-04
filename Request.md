@@ -41,4 +41,5 @@ toupeira     | 835                    | manga_osyo   |                          
 justinmk     | 886                    | thinca       |                                                                                                   | [リンク](https://github.com/justinmk/config/blob/master/.vimrc)
 joedicastro     | 1678                    | rhysd       | スター数が多い．海外の neobundle 勢．                                                                                                  | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
 eagletmt     | 分割されてる           | anekos       | なのはすける                                                                                      | [リンク](https://raw.github.com/eagletmt/dotfiles/master/dot.vimrc)
+kepbod       | 1039                 | rhysd        |                                                                                       | [リンク](https://github.com/kepbod/ivim/blob/master/vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
