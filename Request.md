@@ -42,4 +42,5 @@ justinmk     | 886                    | thinca       |                          
 joedicastro     | 1678                    | rhysd       | スター数が多い．海外の neobundle 勢．                                                                                                  | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
 eagletmt     | 分割されてる           | anekos       | なのはすける                                                                                      | [リンク](https://raw.github.com/eagletmt/dotfiles/master/dot.vimrc)
 kepbod       | 1039                 | rhysd        |                                                                                       | [リンク](https://github.com/kepbod/ivim/blob/master/vimrc)
+bootleq       | 2811                | osyo-manga       |                                                                                       | [リンク](https://github.com/bootleq/vimrc_human/blob/master/.vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
