@@ -13,10 +13,10 @@
 
 ## リスト
 
-誰のvimrc?   | 登録時点の行数(参考値) | リクエスト者 | 備考                                                                                              | URL                                                                     
------------- | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- 
+誰のvimrc?   | 登録時点の行数(参考値) | リクエスト者 | 備考                                                                                              | URL
+------------ | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
 jceb         | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている                                                         | [リンク](https://github.com/jceb/vimrc/tree/master/config)
-yuroyoro     | 1455                   | thinca       | vimrc が分割されている。行数はcatした行数                                                                            | [リンク](https://github.com/yuroyoro/dotfiles/blob/master/.vimrc)
+yuroyoro     | 1455                   | thinca       | vimrc が分割されている。行数はcatした行数                                                         | [リンク](https://github.com/yuroyoro/dotfiles/blob/master/.vimrc)
 soh335       | 490                    | thinca       |                                                                                                   | [リンク](https://github.com/soh335/dotfiles/blob/master/.vimrc)
 hokaccha     | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115) | [リンク](https://github.com/hokaccha/dotfiles/blob/master/.vimrc)
 edom18       | 246                    | thinca       |                                                                                                   | [リンク](https://github.com/edom18/vim/blob/master/_vimrc)
@@ -39,8 +39,9 @@ emorikawa    | 403                    | thinca       | [情報提供](http://www
 udadada      | 562                    | thinca       | コメントは韓国語                                                                                  | [リンク](https://github.com/udadada/dotfiles/blob/master/vim/.vimrc)
 toupeira     | 835                    | manga_osyo   |                                                                                                   | [リンク](https://github.com/toupeira/dotfiles/blob/master/vim/vimrc)
 justinmk     | 886                    | thinca       |                                                                                                   | [リンク](https://github.com/justinmk/config/blob/master/.vimrc)
-joedicastro     | 1678                    | rhysd       | スター数が多い．海外の neobundle 勢．                                                                                                  | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
+joedicastro  | 1678                   | rhysd        | スター数が多い．海外の neobundle 勢．                                                             | [リンク](https://github.com/joedicastro/dotfiles/blob/master/vim/vimrc)
 eagletmt     | 分割されてる           | anekos       | なのはすける                                                                                      | [リンク](https://raw.github.com/eagletmt/dotfiles/master/dot.vimrc)
-kepbod       | 1039                 | rhysd        |                                                                                       | [リンク](https://github.com/kepbod/ivim/blob/master/vimrc)
-bootleq       | 2811                | osyo-manga       |                                                                                       | [リンク](https://github.com/bootleq/vimrc_human/blob/master/.vimrc)
+kepbod       | 1039                   | rhysd        |                                                                                                   | [リンク](https://github.com/kepbod/ivim/blob/master/vimrc)
+bootleq      | 2811                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/bootleq/vimrc_human/blob/master/.vimrc)
+Rykka        | 1484                   | deris        |                                                                                                   | [リンク](https://github.com/Rykka/dotfiles/blob/master/.vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
