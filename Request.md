@@ -44,4 +44,5 @@ eagletmt     | 分割されてる           | anekos       | なのはすける 
 kepbod       | 1039                   | rhysd        |                                                                                                   | [リンク](https://github.com/kepbod/ivim/blob/master/vimrc)
 bootleq      | 2811                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/bootleq/vimrc_human/blob/master/.vimrc)
 Rykka        | 1484                   | deris        |                                                                                                   | [リンク](https://github.com/Rykka/dotfiles/blob/master/.vimrc)
+saihoooooooo | 2007                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/saihoooooooo/dotfiles/blob/master/.vimrc)
 ...          | ...                    | ...          | ...                                                                                               | ...
