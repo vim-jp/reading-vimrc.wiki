@@ -48,4 +48,5 @@ portown        | 847                    | osyo-manga   |                        
 cocopon        | 450                    | osyo-manga   |                                                                                                                           | [リンク](https://github.com/cocopon/dotfiles/blob/master/.vimrc)
 gregstallings  | 476                    | thinca       |                                                                                                                           | [リンク](https://github.com/gregstallings/vimfiles/blob/master/vimrc)
 luke-gru       | 655                    | deris        |                                                                                                                           | [リンク](https://github.com/luke-gru/dotfiles/blob/master/.vimrc)
+supermomonga       | 1836                    | rbtnn        |   | [リンク](https://github.com/supermomonga/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                                                       | ...
