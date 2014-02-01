@@ -49,4 +49,6 @@ furu           | 807                    | LeafCage     |                        
 5t111111       | 500                    | osyo-manga   |                                                                                                                           | [リンク](https://github.com/5t111111/dotfiles/blob/master/.vimrc)
 haus           | 分割されてる           | deris        |                                                                                                                           | [リンク](https://github.com/guns/haus/blob/master/etc/vimrc)
 reedes         | 670           | osyo-manga        |                                                                                                                           | [リンク](https://github.com/reedes/vim-config/blob/master/vimrc)
+joshtch        | 956                    | haya14busa   |                                                                                                                           | [リンク](https://github.com/joshtch/dotfiles/blob/master/vimrc)
+
 ...            | ...                    | ...          | ...                                                                                                                       | ...
