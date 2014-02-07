@@ -51,4 +51,5 @@ haus           | 分割されてる           | deris        |                  
 reedes         | 670                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/reedes/vim-config/blob/master/vimrc)
 joshtch        | 956                    | haya14busa   |                                                                                                   | [リンク](https://github.com/joshtch/dotfiles/blob/master/vimrc)
 lesguillemets  | 545                    | thinca       |                                                                                                   | [リンク](https://github.com/lesguillemets/myvim/blob/master/.vimrc)
+lesguillemets  | 1008                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/shenqi/dotfiles/blob/master/home/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
