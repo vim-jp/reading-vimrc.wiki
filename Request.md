@@ -52,4 +52,5 @@ reedes         | 670                    | osyo-manga   |                        
 joshtch        | 956                    | haya14busa   |                                                                                                   | [リンク](https://github.com/joshtch/dotfiles/blob/master/vimrc)
 lesguillemets  | 545                    | thinca       |                                                                                                   | [リンク](https://github.com/lesguillemets/myvim/blob/master/.vimrc)
 shenqi  | 1008                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/shenqi/dotfiles/blob/master/home/.vimrc)
+crazymaster  | 856                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/crazymaster/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
