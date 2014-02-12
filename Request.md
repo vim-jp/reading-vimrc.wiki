@@ -53,4 +53,5 @@ joshtch        | 956                    | haya14busa   |                        
 lesguillemets  | 545                    | thinca       |                                                                                                   | [リンク](https://github.com/lesguillemets/myvim/blob/master/.vimrc)
 shenqi  | 1008                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/shenqi/dotfiles/blob/master/home/.vimrc)
 crazymaster  | 856                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/crazymaster/dotfiles/blob/master/.vimrc)
+glts  | 518                    | haya14busa       |  maktabaを何かしらで使ってる                    | [リンク](https://github.com/glts/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
