@@ -52,4 +52,5 @@ shenqi  | 1008                    | osyo-manga       |                          
 crazymaster  | 856                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/crazymaster/dotfiles/blob/master/.vimrc)
 glts  | 518                    | haya14busa       |  maktabaを何かしらで使ってる                    | [リンク](https://github.com/glts/dotfiles/blob/master/.vimrc)
 AtsushiM  | 645                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/AtsushiM/vimrc/blob/master/vimrc)
+gcmt  | 884                    | osyo-manga       |                                                                                                   | [リンク](https://github.com/gcmt/dotfiles/blob/master/vim/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
