@@ -46,7 +46,6 @@ lesguillemets  | 545                    | thinca       |                        
 shenqi         | 1008                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/shenqi/dotfiles/blob/master/home/.vimrc)
 crazymaster    | 856                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/crazymaster/dotfiles/blob/master/.vimrc)
 AtsushiM       | 645                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/AtsushiM/vimrc/blob/master/vimrc)
-gcmt           | 884                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/gcmt/dotfiles/blob/master/vim/.vimrc)
 machakann      | 2457                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/machakann/vimrc/blob/master/.vimrc)
 srockstyle     | 473                    | thinca       |                                                                                                   | [リンク](https://github.com/srockstyle/vimrc/blob/master/dot_vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
