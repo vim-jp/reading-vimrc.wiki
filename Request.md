@@ -45,4 +45,5 @@ AtsushiM       | 645                    | osyo-manga   |                        
 machakann      | 2457                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/machakann/vimrc/blob/master/.vimrc)
 srockstyle     | 473                    | thinca       |                                                                                                   | [リンク](https://github.com/srockstyle/vimrc/blob/master/dot_vimrc)
 chibicode      | 448                    | haya14busa   |                                                                                                   | [リンク](https://github.com/chibicode/vimrc/blob/master/vimrc.vim)
+violetyk       | 1502                   | haya14busa   |                                                                                                   | [リンク](https://github.com/violetyk/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
