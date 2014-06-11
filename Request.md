@@ -46,5 +46,6 @@ machakann      | 2457                   | osyo-manga   |                        
 srockstyle     | 473                    | thinca       |                                                                                                   | [リンク](https://github.com/srockstyle/vimrc/blob/master/dot_vimrc)
 chibicode      | 448                    | haya14busa   |                                                                                                   | [リンク](https://github.com/chibicode/vimrc/blob/master/vimrc.vim)
 hoelzro        | 分割されてる           | mattn        |                                                                                                   | [リンク](https://raw.githubusercontent.com/hoelzro/vimfiles/master/vimrc)
+koara-local    | 761                    | thinca       |                                                                                                   | [リンク](https://github.com/koara-local/dotvim/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
