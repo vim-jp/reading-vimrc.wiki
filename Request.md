@@ -29,7 +29,6 @@ naoty          | 415                    | thinca       |                        
 tokuhirom      | 541                    | thinca       |                                                                                                   | [リンク](http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1)
 aCayF          | 294                    | manga_osyo   |                                                                                                   | [リンク](https://github.com/aCayF/.vim/blob/master/.vimrc)
 emonkak        | 2904                   | deris        |                                                                                                   | [リンク](https://github.com/emonkak/config/blob/master/vim/dot.vimrc)
-eagletmt       | 分割されてる           | anekos       | なのはすける                                                                                      | [リンク](https://raw.github.com/eagletmt/dotfiles/master/dot.vimrc)
 monochromegane | 431                    | thinca       |                                                                                                   | [リンク](https://github.com/monochromegane/dotfiles/blob/master/vimrc)
 yasu-n         | 613                    | thinca       |                                                                                                   | [リンク](https://github.com/yasu-n/dotfiles/blob/master/vimrc)
 shiwano        | 615                    | thinca       |                                                                                                   | [リンク](https://github.com/shiwano/dotfiles/blob/master/dot.vimrc)
@@ -47,5 +46,4 @@ srockstyle     | 473                    | thinca       |                        
 chibicode      | 448                    | haya14busa   |                                                                                                   | [リンク](https://github.com/chibicode/vimrc/blob/master/vimrc.vim)
 hoelzro        | 分割されてる           | mattn        |                                                                                                   | [リンク](https://raw.githubusercontent.com/hoelzro/vimfiles/master/vimrc)
 koara-local    | 761                    | thinca       |                                                                                                   | [リンク](https://github.com/koara-local/dotvim/blob/master/vimrc)
-tarruda        | 708                    | lesguillemets|                                                                                                   | [リンク](https://github.com/tarruda/dot-files/blob/master/vim/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
