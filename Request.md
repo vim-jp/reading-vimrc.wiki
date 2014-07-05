@@ -45,4 +45,5 @@ chibicode      | 448                    | haya14busa   |                        
 hoelzro        | 分割されてる           | mattn        |                                                                                                   | [リンク](https://raw.githubusercontent.com/hoelzro/vimfiles/master/vimrc)
 koara-local    | 761                    | thinca       |                                                                                                   | [リンク](https://github.com/koara-local/dotvim/blob/master/vimrc)
 divad12        | 730                    | haya14busa   |                                                                                                   | [リンク](https://github.com/divad12/dotfiles/blob/master/.vimrc)
+Songmu         | 858                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/Songmu/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
