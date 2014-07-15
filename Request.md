@@ -48,4 +48,5 @@ Songmu         | 858                    | osyo-manga   |                        
 junegunn       | 1346                   | haya14busa   |                                                                                                   | [リンク](https://github.com/junegunn/dotfiles/blob/master/vimrc)
 dalibor        | 605                    | haya14busa   |                                                                                                   | [リンク](https://github.com/dalibor/vimfiles/blob/master/vimrc)
 hachibeeDI     | 2608                   | sgur         | python勢, smartinput豊富, Vim Hacksよく読んでる                                                                                          | [リンク](https://github.com/hachibeeDI/dotfiles/blob/master/.vimrc)
+scheakur       | 951                    | osyo-manga   |                                                                                          | [リンク](https://github.com/scheakur/dotfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
