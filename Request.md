@@ -49,4 +49,5 @@ junegunn       | 1346                   | haya14busa   |                        
 hachibeeDI     | 2608                   | sgur         | python勢, smartinput豊富, Vim Hacksよく読んでる                                                   | [リンク](https://github.com/hachibeeDI/dotfiles/blob/master/.vimrc)
 jaxbot         | 262                    | haya14busa   |                                                                                                   | [リンク](https://github.com/jaxbot/vimfiles/blob/master/vimrc)
 JunichiIto     | 234                    | deris        |                                                                                                   | [リンク](https://github.com/JunichiIto/dotfiles/blob/master/.vimrc)
+nyangry        | 988                    | deris        |                                                                                                   | [リンク](https://github.com/nyangry/dotfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
