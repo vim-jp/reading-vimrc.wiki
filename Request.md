@@ -51,4 +51,5 @@ jaxbot         | 262                    | haya14busa   |                        
 JunichiIto     | 234                    | deris        |                                                                                                   | [リンク](https://github.com/JunichiIto/dotfiles/blob/master/.vimrc)
 nyangry        | 988                    | deris        |                                                                                                   | [リンク](https://github.com/nyangry/dotfiles/blob/master/vimrc)
 todashuta      | 2305                   | osyo-manga        |                                                                                                   | [リンク](https://github.com/todashuta/.dotfiles/blob/master/.vimrc)
+suy            | 1245                   | osyo-manga        |                                                                                                   | [リンク](https://github.com/suy/configs/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
