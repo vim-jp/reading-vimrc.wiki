@@ -50,4 +50,5 @@ hachibeeDI     | 2608                   | sgur         | python勢, smartinput�
 jaxbot         | 262                    | haya14busa   |                                                                                                   | [リンク](https://github.com/jaxbot/vimfiles/blob/master/vimrc)
 JunichiIto     | 234                    | deris        |                                                                                                   | [リンク](https://github.com/JunichiIto/dotfiles/blob/master/.vimrc)
 nyangry        | 988                    | deris        |                                                                                                   | [リンク](https://github.com/nyangry/dotfiles/blob/master/vimrc)
+todashuta      | 2305                   | osyo-manga        |                                                                                                   | [リンク](https://github.com/todashuta/.dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
