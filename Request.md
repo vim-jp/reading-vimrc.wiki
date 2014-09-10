@@ -50,4 +50,5 @@ suy            | 1245                   | osyo-manga   |                        
 vimconf        | 572                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/timss/vimconf/blob/master/.vimrc)
 murajun1978    | 分割                   | haya14busa   |                                                                                                   | [リンク](https://github.com/murajun1978/dotfiles/blob/master/.vimrc)
 blueyed        | 3287                   | deris        |                                                                                                   | [リンク](https://github.com/blueyed/dotfiles/blob/master/vimrc)
+jdavis         | 653                    | haya14busa   | NeoVim 関連                                                                                       | [リンク](https://github.com/jdavis/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
