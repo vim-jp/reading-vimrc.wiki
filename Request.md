@@ -52,4 +52,6 @@ murajun1978    | 分割                   | haya14busa   |                      
 blueyed        | 3287                   | deris        |                                                                                                   | [リンク](https://github.com/blueyed/dotfiles/blob/master/vimrc)
 jdavis         | 653                    | haya14busa   | NeoVim 関連                                                                                       | [リンク](https://github.com/jdavis/dotfiles/blob/master/.vimrc)
 DeaR           | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/DeaR/dotfiles/blob/master/.vimrc)
+angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
+
 ...            | ...                    | ...          | ...                                                                                               | ...
