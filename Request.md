@@ -19,7 +19,6 @@ jceb           | 測定不能               | osyo-manga   | vim-orgmode の作�
 soh335         | 490                    | thinca       |                                                                                                   | [リンク](https://github.com/soh335/dotfiles/blob/master/.vimrc)
 hokaccha       | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115) | [リンク](https://github.com/hokaccha/dotfiles/blob/master/.vimrc)
 y-uuki         | 766                    | rhysd        |                                                                                                   | [リンク](https://github.com/y-uuki/dotfiles/blob/master/.vimrc)
-frah           | 1054                   | rhysd        |                                                                                                   | [リンク](https://github.com/frah/dotfiles/blob/master/.vimrc)
 mashiro        | 455                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/mashiro/dot-files/blob/master/.vimrc)
 hotchpotch     | 536                    | thinca       |                                                                                                   | [リンク](https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc)
 motemen        | 474                    | thinca       | なぜか github からは 2 行しか見れない。raw で確認可能                                             | [リンク](https://github.com/motemen/dotfiles/blob/master/.vimrc)
