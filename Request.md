@@ -13,7 +13,7 @@
 
 ## リスト
 
-誰のvimrc?     | 登録時点の<br>行数(参考値) | リクエスト者 | 備考                                                                                              | URL
+誰のvimrc?     | 登録時点の<br>行数(参考値) | リクエスト者 | 備考                                                                                          | URL
 ------------   | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
 jceb           | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている                                                         | [リンク](https://github.com/jceb/vimrc/tree/master/config)
 soh335         | 490                    | thinca       |                                                                                                   | [リンク](https://github.com/soh335/dotfiles/blob/master/.vimrc)
@@ -48,4 +48,5 @@ blueyed        | 3287                   | deris        |                        
 jdavis         | 653                    | haya14busa   | NeoVim 関連                                                                                       | [リンク](https://github.com/jdavis/dotfiles/blob/master/.vimrc)
 DeaR           | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/DeaR/dotfiles/blob/master/.vimrc)
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
+bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
