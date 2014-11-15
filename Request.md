@@ -48,5 +48,5 @@ jdavis         | 653                    | haya14busa   | NeoVim 関連          
 DeaR           | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/DeaR/dotfiles/blob/master/.vimrc)
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
-rdlugosz       | 727                    | haya14busa   | http://www.reddit.com/r/vim/comments/2lvx5d/commented_the_heck_out_of_my_vimrc_lots_of/           | [リンク](https://github.com/rdlugosz/dotfiles/blob/master/vimrc)
+rdlugosz       | 727                    | haya14busa   | [参照](http://www.reddit.com/r/vim/comments/2lvx5d/commented_the_heck_out_of_my_vimrc_lots_of/)           | [リンク](https://github.com/rdlugosz/dotfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
