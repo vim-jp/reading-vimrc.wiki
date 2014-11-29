@@ -18,7 +18,6 @@
 jceb           | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている                                                         | [リンク](https://github.com/jceb/vimrc/tree/master/config)
 soh335         | 490                    | thinca       |                                                                                                   | [リンク](https://github.com/soh335/dotfiles/blob/master/.vimrc)
 hokaccha       | 376                    | thinca       | [プラグイン関係](https://github.com/hokaccha/dotfiles/blob/master/.vimrc.bundle) は別にあり(L115) | [リンク](https://github.com/hokaccha/dotfiles/blob/master/.vimrc)
-y-uuki         | 766                    | rhysd        |                                                                                                   | [リンク](https://github.com/y-uuki/dotfiles/blob/master/.vimrc)
 mashiro        | 455                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/mashiro/dot-files/blob/master/.vimrc)
 hotchpotch     | 536                    | thinca       |                                                                                                   | [リンク](https://github.com/hotchpotch/dotfiles-vim/blob/master/.vimrc)
 motemen        | 474                    | thinca       | なぜか github からは 2 行しか見れない。raw で確認可能                                             | [リンク](https://github.com/motemen/dotfiles/blob/master/.vimrc)
@@ -47,4 +46,8 @@ DeaR           | 4568                   | thinca       |                        
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
 rdlugosz       | 727                    | haya14busa   | [参照](http://www.reddit.com/r/vim/comments/2lvx5d/commented_the_heck_out_of_my_vimrc_lots_of/)   | [リンク](https://github.com/rdlugosz/dotfiles/blob/master/vimrc)
+hakobe         | 477                    | y-uuki       |                                                                                                   | [リンク](https://github.com/hakobe/dotfiles/blob/master/.vimrc)
+yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
+
+
