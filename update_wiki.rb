@@ -16,8 +16,7 @@ require 'json'
 uri = URI.parse('http://vim-jp.org/reading-vimrc/json/archives.json')
 json = Net::HTTP.get(uri)
 result = JSON.parse(json)
-# last_author_name = result[-1][:author][:name]
-last_author_name = 'hokaccha'
+last_author_name = result[-1][:author][:name]
 
 # Target File
 request_file = File::expand_path("#{File::dirname(__FILE__)}/Request.md")
