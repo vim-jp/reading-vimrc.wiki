@@ -44,7 +44,6 @@ DeaR           | 4568                   | thinca       |                        
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
 rdlugosz       | 727                    | haya14busa   | [参照](http://www.reddit.com/r/vim/comments/2lvx5d/commented_the_heck_out_of_my_vimrc_lots_of/)   | [リンク](https://github.com/rdlugosz/dotfiles/blob/master/vimrc)
-hakobe         | 477                    | y-uuki       |                                                                                                   | [リンク](https://github.com/hakobe/dotfiles/blob/master/.vimrc)
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
 mtth           | 891                    | rbtnn        || [リンク](https://github.com/mtth/.dotfiles/blob/master/src/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
