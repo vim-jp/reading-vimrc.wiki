@@ -48,10 +48,10 @@ def remove_last
   uri = URI.parse('http://vim-jp.org/reading-vimrc/json/archives.json')
   json = Net::HTTP.get(uri)
   result = JSON.parse(json)
-  last_author_name = result[-1]['author']['name']
+  auther_names = result.map {|entry| entry['author']['name'] }.join('|')
 
   update_request do |lines|
-    lines.reject {|line| line =~ /^#{last_author_name}/ }
+    lines.reject {|line| line =~ /^(?:#{auther_names})\s+\|/ }
   end
 end
 
