@@ -61,4 +61,5 @@ martin-svk | 710 | thinca | | [リンク](https://github.com/martin-svk/dot-file
 davydovanton | 322 | thinca | | [リンク](https://github.com/davydovanton/dotfiles/blob/master/vim/vimrc)
 slith76 | 405 | thinca | | [リンク](https://github.com/slith76/dotfiles/blob/master/vimrc)
 juliobiason | 330 | thinca | | [リンク](https://bitbucket.org/juliobiason/vim-configs/src/d894b0007f630574258ac0538354043dd65fd1c9/configs/vimrc?at=master)
+ntddk | 212 | rhysd | | [リンク](https://github.com/ntddk/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
