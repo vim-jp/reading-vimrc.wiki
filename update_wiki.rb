@@ -59,7 +59,7 @@ def update_request(&block)
   # Target File
   request_file = File::expand_path("#{File::dirname(__FILE__)}/Request.md")
 
-  IO.write(request_file, block.call(IO.readlines(request_file).map(&:chomp)).join("\r\n"))
+  IO.write(request_file, block.call(IO.readlines(request_file).map(&:chomp)).map {|l| "#{l}\r\n"}.join())
 end
 
 if ARGV.empty?
