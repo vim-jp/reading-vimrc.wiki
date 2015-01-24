@@ -47,7 +47,6 @@ YoshihiroIto   | 2982                   | thinca       |                        
 miripiruni | 728 | haya14busa | | [リンク](https://github.com/miripiruni/vimi/blob/master/.vimrc)
 emilyst | 857 | thinca | | [リンク](https://github.com/emilyst/home/blob/master/.vimrc)
 fmoralesc | 405 | thinca | | [リンク](https://github.com/fmoralesc/dotfiles/blob/master/.vimrc)
-tejr | 606 | thinca | | [リンク](https://github.com/tejr/dotfiles/blob/master/vim/vimrc)
 mortonfox | 1431 | thinca | | [リンク](https://github.com/mortonfox/myvimrc/blob/master/_vimrc)
 jesusangelm | 336 | thinca | | [リンク](https://github.com/jesusangelm/ConfVim/blob/master/vimrc)
 vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotfiles/blob/master/vimrc)
