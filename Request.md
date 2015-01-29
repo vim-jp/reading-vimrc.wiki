@@ -64,4 +64,5 @@ bbatha | 331 | thinca | | [リンク](https://github.com/bbatha/dotfiles/blob/ma
 heroheman | 360 | thinca | | [リンク](https://github.com/heroheman/dotfiles/blob/master/vimrc)
 yassu | 452 | thinca | | [リンク](https://gist.github.com/yassu/fddbc1ef130b5ff13c84)
 smutch | 699  | miyako |  | [リンク](https://github.com/smutch/vim-config/blob/master/vimrc)
+amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
