@@ -43,7 +43,6 @@ bchretien      | 4568                   | thinca       |                        
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
 mtth           | 891                    | rbtnn        |                                                                                                   | [リンク](https://github.com/mtth/.dotfiles/blob/master/src/vimrc)
 YoshihiroIto   | 2982                   | thinca       |                                                                                                   | [リンク](https://github.com/YoshihiroIto/dotfiles/blob/master/.vimrc)
-miripiruni | 728 | haya14busa | | [リンク](https://github.com/miripiruni/vimi/blob/master/.vimrc)
 emilyst | 857 | thinca | | [リンク](https://github.com/emilyst/home/blob/master/.vimrc)
 fmoralesc | 405 | thinca | | [リンク](https://github.com/fmoralesc/dotfiles/blob/master/.vimrc)
 mortonfox | 1431 | thinca | | [リンク](https://github.com/mortonfox/myvimrc/blob/master/_vimrc)
