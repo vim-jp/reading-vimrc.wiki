@@ -51,7 +51,6 @@ vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotf
 meIias | 350 | thinca | | [リンク](https://github.com/meIias/dotvim/blob/master/vimrc)
 vesanieminen | 284 | thinca | | [リンク](https://github.com/vesanieminen/vim-conf/blob/master/.vimrc)
 romainl | 342 | thinca | | [リンク](https://github.com/romainl/dotvim/blob/master/vimrc)
-PonderingGrower | 774 | thinca | | [リンク](https://github.com/PonderingGrower/dotfiles/blob/master/.vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
 martin-svk | 710 | thinca | | [リンク](https://github.com/martin-svk/dot-files/blob/master/vim/vimrc)
 davydovanton | 322 | thinca | | [リンク](https://github.com/davydovanton/dotfiles/blob/master/vim/vimrc)
