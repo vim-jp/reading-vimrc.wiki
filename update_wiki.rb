@@ -10,7 +10,8 @@
 
 require 'net/http'
 require 'uri'
-require 'json'
+require 'open-uri'
+require 'yaml'
 
 def add_request(urls)
   # Add request
@@ -44,10 +45,8 @@ def add_request(urls)
 end
 
 def remove_last
-  # Json Data
-  uri = URI.parse('http://vim-jp.org/reading-vimrc/json/archives.json')
-  json = Net::HTTP.get(uri)
-  result = JSON.parse(json)
+  uri = URI.parse('https://raw.githubusercontent.com/vim-jp/reading-vimrc/gh-pages/_data/archives.yml')
+  result = YAML.load(open(uri).read)
   auther_names = result.map {|entry| entry['author']['name'] }.join('|')
 
   update_request do |lines|
