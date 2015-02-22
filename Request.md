@@ -61,4 +61,5 @@ heroheman | 360 | thinca | | [リンク](https://github.com/heroheman/dotfiles/b
 yassu | 452 | thinca | | [リンク](https://gist.github.com/yassu/fddbc1ef130b5ff13c84)
 smutch | 699  | miyako |  | [リンク](https://github.com/smutch/vim-config/blob/master/vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs/basic.vim)
+tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
