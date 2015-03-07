@@ -40,7 +40,6 @@ DeaR           | 4568                   | thinca       |                        
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
-mtth           | 891                    | rbtnn        |                                                                                                   | [リンク](https://github.com/mtth/.dotfiles/blob/master/src/vimrc)
 YoshihiroIto   | 2982                   | thinca       |                                                                                                   | [リンク](https://github.com/YoshihiroIto/dotfiles/blob/master/.vimrc)
 emilyst | 857 | thinca | | [リンク](https://github.com/emilyst/home/blob/master/.vimrc)
 fmoralesc | 405 | thinca | | [リンク](https://github.com/fmoralesc/dotfiles/blob/master/.vimrc)
