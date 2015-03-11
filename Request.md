@@ -58,6 +58,7 @@ bbatha | 331 | thinca | | [リンク](https://github.com/bbatha/dotfiles/blob/ma
 heroheman | 360 | thinca | | [リンク](https://github.com/heroheman/dotfiles/blob/master/vimrc)
 yassu | 452 | thinca | | [リンク](https://github.com/yassu/dotfiles/blob/master/vimrc)
 smutch | 699  | miyako |  | [リンク](https://github.com/smutch/vim-config/blob/master/vimrc)
-amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs/basic.vim)
+amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs/basic.vi)
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
+aiya_000 | 2094 | aiya_000 | 戦闘力 約1024 | [リンク](https://github.com/aiya000/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
