@@ -58,4 +58,5 @@ heroheman | 360 | thinca | | [リンク](https://github.com/heroheman/dotfiles/b
 smutch | 699  | miyako |  | [リンク](https://github.com/smutch/vim-config/blob/master/vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
+b4b4r07 | 3630 |  | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
