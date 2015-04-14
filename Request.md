@@ -60,4 +60,5 @@ tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blo
 b4b4r07 | 3630 |  | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
 Pyrohh | 385 | haya14busa | nvimrc(neovim関連) | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 Tosainu | 871 | haya14busa | | [リンク](https://github.com/Tosainu/dotfiles/blob/master/.vimrc)
+mhinz | 708 | haya14busa | | [リンク](https://github.com/mhinz/dotfiles/blob/master/vim/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
