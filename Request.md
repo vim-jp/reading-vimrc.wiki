@@ -55,5 +55,4 @@ amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/mas
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 b4b4r07 | 3630 | haya14busa | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
 Pyrohh | 385 | haya14busa | nvimrc(neovim関連) | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
-Tosainu | 871 | haya14busa | | [リンク](https://github.com/Tosainu/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
