@@ -55,5 +55,5 @@ amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/mas
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 b4b4r07 | 3630 | haya14busa | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
 Pyrohh | 385 | haya14busa | nvimrc(neovim関連) | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
-gregstallings | 537 | haya14busa | http://www.reddit.com/r/vim/comments/370j6z/an_obsessively_organized_vim_config/ | [リンク](https://github.com/gregstallings/vimfiles/blob/master/vimrc)
+gregstallings | 537 | haya14busa | [reddit](http://www.reddit.com/r/vim/comments/370j6z/an_obsessively_organized_vim_config/) | [リンク](https://github.com/gregstallings/vimfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
