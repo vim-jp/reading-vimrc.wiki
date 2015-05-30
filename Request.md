@@ -38,7 +38,6 @@ bchretien      | 4568                   | thinca       |                        
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
 YoshihiroIto   | 2982                   | thinca       |                                                                                                   | [リンク](https://github.com/YoshihiroIto/dotfiles/blob/master/.vimrc)
 fmoralesc | 405 | thinca | | [リンク](https://github.com/fmoralesc/dotfiles/blob/master/.vimrc)
-mortonfox | 1431 | thinca | | [リンク](https://github.com/mortonfox/myvimrc/blob/master/_vimrc)
 jesusangelm | 336 | thinca | | [リンク](https://github.com/jesusangelm/ConfVim/blob/master/vimrc)
 vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotfiles/blob/master/vimrc)
 meIias | 350 | thinca | | [リンク](https://github.com/meIias/dotvim/blob/master/vimrc)
