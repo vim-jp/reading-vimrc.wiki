@@ -54,4 +54,5 @@ Pyrohh | 385 | haya14busa | nvimrc(neovim関連) | [リンク](https://github.co
 iishikawa | 1289 | thinca | | [リンク](https://github.com/iishikawa/dotfiles/blob/master/.vimrc)
 BohrShaw | 728 | haya14busa | | [リンク](https://github.com/BohrShaw/vish/blob/master/vimrc)
 ryanoasis | 1580 | haya14busa | | [リンク](https://github.com/ryanoasis/dotfiles/blob/master/_vimrc)
+liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
