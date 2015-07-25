@@ -27,7 +27,6 @@ haus           | 分割されてる           | deris        |                  
 crazymaster    | 856                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/crazymaster/dotfiles/blob/master/.vimrc)
 machakann      | 2457                   | osyo-manga   |                                                                                                   | [リンク](https://github.com/machakann/vimrc/blob/master/.vimrc)
 hoelzro        | 分割されてる           | mattn        |                                                                                                   | [リンク](https://raw.githubusercontent.com/hoelzro/vimfiles/master/vimrc)
-hachibeeDI     | 2608                   | sgur         | python勢, smartinput豊富, Vim Hacksよく読んでる                                                   | [リンク](https://github.com/hachibeeDI/dotfiles/blob/master/.vimrc)
 jaxbot         | 262                    | haya14busa   |                                                                                                   | [リンク](https://github.com/jaxbot/vimfiles/blob/master/vimrc)
 murajun1978    | 分割                   | haya14busa   |                                                                                                   | [リンク](https://github.com/murajun1978/dotfiles/blob/master/.vimrc)
 angelic-sedition | 1738                 | haya14busa   |                                                                                                   | [リンク](https://github.com/angelic-sedition/dotfiles/blob/master/vim/.vimrc)
@@ -41,7 +40,6 @@ meIias | 350 | thinca | | [リンク](https://github.com/meIias/dotvim/blob/mast
 vesanieminen | 284 | thinca | | [リンク](https://github.com/vesanieminen/vim-conf/blob/master/.vimrc)
 romainl | 342 | thinca | | [リンク](https://github.com/romainl/dotvim/blob/master/vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
-martin-svk | 710 | thinca | | [リンク](https://github.com/martin-svk/dot-files/blob/master/vim/vimrc)
 davydovanton | 322 | thinca | | [リンク](https://github.com/davydovanton/dotfiles/blob/master/vim/vimrc)
 juliobiason | 330 | thinca | | [リンク](https://bitbucket.org/juliobiason/vim-configs/src/d894b0007f630574258ac0538354043dd65fd1c9/configs/vimrc?at=master)
 ntddk | 212 | rhysd | | [リンク](https://github.com/ntddk/dotfiles/blob/master/.vimrc)
@@ -55,5 +53,4 @@ iishikawa | 1289 | thinca | | [リンク](https://github.com/iishikawa/dotfiles/
 BohrShaw | 728 | haya14busa | | [リンク](https://github.com/BohrShaw/vish/blob/master/vimrc)
 ryanoasis | 1580 | haya14busa | | [リンク](https://github.com/ryanoasis/dotfiles/blob/master/_vimrc)
 liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dotfiles/blob/master/.vimrc)
-Rykka | 1971 | haya14busa | | [リンク](https://github.com/Rykka/dotfile/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
