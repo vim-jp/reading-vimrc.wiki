@@ -19,7 +19,6 @@
 jceb           | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている                                                         | [リンク](https://github.com/jceb/vimrc/tree/master/config)
 mashiro        | 455                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/mashiro/dot-files/blob/master/.vimrc)
 tokuhirom      | 541                    | thinca       | リンク切れ                                                                                        | [リンク](http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1)
-aCayF          | 294                    | manga_osyo   |                                                                                                   | [リンク](https://github.com/aCayF/.vim/blob/master/.vimrc)
 emonkak        | 2904                   | deris        |                                                                                                   | [リンク](https://github.com/emonkak/config/blob/master/vim/dot.vimrc)
 pekepeke       | 7503                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
 haus           | 分割されてる           | deris        |                                                                                                   | [リンク](https://github.com/guns/haus/blob/master/etc/vimrc)
