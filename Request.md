@@ -49,6 +49,5 @@ ryanoasis | 1580 | haya14busa | | [リンク](https://github.com/ryanoasis/dotfi
 liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dotfiles/blob/master/.vimrc)
 akinama | 496 | thinca | | [リンク](https://github.com/akinama/dotfiles/blob/master/.vimrc)
 yyotti | 2205 | thinca | | [リンク](https://github.com/yyotti/unix_settings/blob/2be9a071041ee2cce1d05c8e6985addec5ceae35/vimrc)
-kamichidu | 940 | kamichidu | 分割 | [リンク](https://github.com/kamichidu/dotfiles/blob/master/vimrc)
 yoshiko-pg | 781 | thinca | | [リンク](https://github.com/yoshiko-pg/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
