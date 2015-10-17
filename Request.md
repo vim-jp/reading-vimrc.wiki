@@ -30,7 +30,6 @@ yuku-t         | 分割                   | y-uuki       |                      
 fmoralesc | 405 | thinca | | [リンク](https://github.com/fmoralesc/dotfiles/blob/master/.vimrc)
 jesusangelm | 336 | thinca | | [リンク](https://github.com/jesusangelm/ConfVim/blob/master/vimrc)
 vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotfiles/blob/master/vimrc)
-meIias | 350 | thinca | | [リンク](https://github.com/meIias/dotvim/blob/master/vimrc)
 vesanieminen | 284 | thinca | | [リンク](https://github.com/vesanieminen/vim-conf/blob/master/.vimrc)
 romainl | 342 | thinca | | [リンク](https://github.com/romainl/dotvim/blob/master/vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
