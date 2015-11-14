@@ -17,7 +17,6 @@
 誰のvimrc?     | 登録時点の<br>行数(参考値) | リクエスト者 | 備考                                                                                          | URL
 ------------   | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
 jceb           | 測定不能               | osyo-manga   | vim-orgmode の作者 vimrc が分割されている                                                         | [リンク](https://github.com/jceb/vimrc/tree/master/config)
-mashiro        | 455                    | osyo-manga   |                                                                                                   | [リンク](https://github.com/mashiro/dot-files/blob/master/vim/.vimrc)
 tokuhirom      | 541                    | thinca       | リンク切れ                                                                                        | [リンク](http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1)
 pekepeke       | 7503                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
 haus           | 分割されてる           | deris        |                                                                                                   | [リンク](https://github.com/guns/haus/blob/master/etc/vimrc)
@@ -46,5 +45,4 @@ liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dot
 yyotti | 2205 | thinca | | [リンク](https://github.com/yyotti/unix_settings/blob/2be9a071041ee2cce1d05c8e6985addec5ceae35/vimrc)
 yoshiko-pg | 781 | thinca | | [リンク](https://github.com/yoshiko-pg/dotfiles/blob/master/.vimrc)
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
-martin-svk | 885 | haya14busa | [Well documented, terminal centric web developer's dot files. Vim/Neovim, Zsh, Tmux, Git included. : vim](https://www.reddit.com/r/vim/comments/3s1nd2/well_documented_terminal_centric_web_developers/) | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 ...            | ...                    | ...          | ...                                                                                               | ...
