@@ -46,4 +46,5 @@ yyotti | 2205 | thinca | | [リンク](https://github.com/yyotti/unix_settings/b
 yoshiko-pg | 781 | thinca | | [リンク](https://github.com/yoshiko-pg/dotfiles/blob/master/.vimrc)
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
 gilbertwyw | 554 | thinca | | [リンク](https://github.com/gilbertwyw/dotfiles/blob/master/vim/vimrc)
+RageZBla | 468 | thinca | | [リンク](https://github.com/RageZBla/dotfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
