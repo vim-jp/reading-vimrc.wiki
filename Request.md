@@ -35,7 +35,6 @@ davydovanton | 322 | thinca | | [リンク](https://github.com/davydovanton/dotf
 juliobiason | 330 | thinca | | [リンク](https://bitbucket.org/juliobiason/vim-configs/src/d894b0007f630574258ac0538354043dd65fd1c9/configs/vimrc?at=master)
 ntddk | 212 | rhysd | | [リンク](https://github.com/ntddk/dotfiles/blob/master/.vimrc)
 bbatha | 331 | thinca | | [リンク](https://github.com/bbatha/dotfiles/blob/master/.vimrc)
-heroheman | 360 | thinca | | [リンク](https://github.com/heroheman/dotfiles/blob/master/vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 b4b4r07 | 3630 | haya14busa | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
