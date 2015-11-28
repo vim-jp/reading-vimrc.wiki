@@ -26,7 +26,6 @@ jaxbot         | 262                    | haya14busa   |                        
 murajun1978    | 分割                   | haya14busa   |                                                                                                   | [リンク](https://github.com/murajun1978/dotfiles/blob/master/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/.vimrc)
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/_vimrc)
-jesusangelm | 336 | thinca | | [リンク](https://github.com/jesusangelm/ConfVim/blob/master/vimrc)
 vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotfiles/blob/master/vimrc)
 vesanieminen | 284 | thinca | | [リンク](https://github.com/vesanieminen/vim-conf/blob/master/.vimrc)
 romainl | 342 | thinca | | [リンク](https://github.com/romainl/dotvim/blob/master/vimrc)
