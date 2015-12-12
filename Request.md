@@ -40,7 +40,6 @@ Pyrohh | 385 | haya14busa | nvimrc(neovim関連) | [リンク](https://github.co
 ryanoasis | 1580 | haya14busa | | [リンク](https://github.com/ryanoasis/dotfiles/blob/master/_vimrc)
 liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dotfiles/blob/master/.vimrc)
 yyotti | 2205 | thinca | | [リンク](https://github.com/yyotti/unix_settings/blob/2be9a071041ee2cce1d05c8e6985addec5ceae35/vimrc)
-yoshiko-pg | 781 | thinca | | [リンク](https://github.com/yoshiko-pg/dotfiles/blob/master/.vimrc)
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
 gilbertwyw | 554 | thinca | | [リンク](https://github.com/gilbertwyw/dotfiles/blob/master/vim/vimrc)
 RageZBla | 468 | thinca | | [リンク](https://github.com/RageZBla/dotfiles/blob/master/vimrc)
