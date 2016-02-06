@@ -44,4 +44,5 @@ ryuzee | 1189 | KazuakiM | | [リンク](https://github.com/ryuzee/vimrc/blob/ma
 zmughal | 609 | KazuakiM | | [リンク](https://github.com/zmughal/vimrc/blob/master/.vimrc)
 pragmaticTNT | 391 | KazuakiM | | [リンク](https://github.com/pragmaticTNT/VIM/blob/master/.vimrc)
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
+kshenoy | 483 | haya14busa | | [リンク](https://github.com/kshenoy/dotvim/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
