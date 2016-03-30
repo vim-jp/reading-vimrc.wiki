@@ -40,4 +40,6 @@ pragmaticTNT | 391 | KazuakiM | | [リンク](https://github.com/pragmaticTNT/VI
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
 kshenoy | 483 | haya14busa | | [リンク](https://github.com/kshenoy/dotvim/blob/master/vimrc)
 ryym | 1473 | thinca | | [リンク](https://github.com/ryym/dotfiles/blob/master/.vim/vimrc)
+DanielFGray | 911 | mattn | [リンク](https://github.com/DanielFGray/dotfiles/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
+
