@@ -39,5 +39,6 @@ gilbertwyw | 554 | thinca | | [リンク](https://github.com/gilbertwyw/dotfiles
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
 ryym | 1473 | thinca | | [リンク](https://github.com/ryym/dotfiles/blob/master/.vim/vimrc)
 DanielFGray | 911 | mattn | | [リンク](https://github.com/DanielFGray/dotfiles/blob/master/vimrc)
+thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
