@@ -22,7 +22,6 @@ haus           | 分割されてる           | deris        |                  
 murajun1978    | 分割                   | haya14busa   |                                                                                                   | [リンク](https://github.com/murajun1978/dotfiles/blob/master/vim/init.vim)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/editor/vimrc)
 yuku-t         | 分割                   | y-uuki       |                                                                                                   | [リンク](https://github.com/yuku-t/dotfiles/blob/master/.vimrc)
-vaibhavsagar | 262 | thinca | | [リンク](https://github.com/vaibhavsagar/dotfiles/blob/master/vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
