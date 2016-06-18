@@ -29,7 +29,6 @@ Pyrohh | 385 | haya14busa | リンク切れ | [リンク](https://github.com/Pyr
 liquidz | 305 | haya14busa | 分割 | [リンク](https://github.com/liquidz/dotfiles/blob/master/.vimrc)
 yyotti | 2205 | thinca | | [リンク](https://github.com/yyotti/unix_settings/blob/2be9a071041ee2cce1d05c8e6985addec5ceae35/vimrc)
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
-gilbertwyw | 554 | thinca | | [リンク](https://github.com/gilbertwyw/dotfiles/blob/master/vim/vimrc)
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
 ryym | 1473 | thinca | | [リンク](https://github.com/ryym/dotfiles/blob/master/dotfiles/vim/vimrc)
 thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
