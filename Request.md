@@ -22,7 +22,6 @@
 ------------   | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
 tokuhirom      | 541                    | thinca       | リンク切れ                                                                                        | [リンク](http://nopaste.64p.org/entry/42E614CE-D3D7-11E2-B7E8-3AC23A9B6EE1)
 pekepeke       | 7503                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
-murajun1978    | 411                    | haya14busa   |                                                                                                   | [リンク](https://github.com/murajun1978/dotvim/blob/master/vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/editor/vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
