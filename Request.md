@@ -33,5 +33,6 @@ ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/mas
 thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
 nvie | 867 | thinca | | [リンク](https://github.com/nvie/vimrc/blob/master/vimrc)
 tlhunter | 366 | thinca | | [リンク](https://github.com/tlhunter/vimrc/blob/master/vimrc)
+ruchee | 949 | thinca | | [リンク](https://github.com/ruchee/vimrc/blob/master/_vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
