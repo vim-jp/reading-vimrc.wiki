@@ -35,5 +35,6 @@ nvie | 867 | thinca | | [リンク](https://github.com/nvie/vimrc/blob/master/vi
 tlhunter | 366 | thinca | | [リンク](https://github.com/tlhunter/vimrc/blob/master/vimrc)
 ruchee | 949 | thinca | | [リンク](https://github.com/ruchee/vimrc/blob/master/_vimrc)
 vgod | 341 | thinca | | [リンク](https://github.com/vgod/vimrc/blob/master/vimrc)
+hotoo | 876 | thinca | | [リンク](https://github.com/hotoo/vimrc/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
