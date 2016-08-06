@@ -31,5 +31,6 @@ Pyrohh | 385 | haya14busa | リンク切れ | [リンク](https://github.com/Pyr
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
 thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
+nvie | 867 | thinca | | [リンク](https://github.com/nvie/vimrc/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
