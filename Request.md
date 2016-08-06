@@ -42,5 +42,6 @@ humiaozuzu | 268 | thinca | | [リンク](https://github.com/humiaozuzu/dot-vimr
 sheerun | 314 | thinca | | [リンク](https://github.com/sheerun/vimrc/blob/master/plugin/vimrc.vim)
 monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/master/.vimrc)
 Slava | 429 | thinca | | [リンク](https://github.com/Slava/vimrc/blob/master/.vimrc)
+hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
