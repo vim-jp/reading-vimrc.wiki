@@ -43,5 +43,6 @@ sheerun | 314 | thinca | | [リンク](https://github.com/sheerun/vimrc/blob/mas
 monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/master/.vimrc)
 Slava | 429 | thinca | | [リンク](https://github.com/Slava/vimrc/blob/master/.vimrc)
 hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
+bingdian | 432 | thinca | | [リンク](https://github.com/bingdian/vimrc/blob/master/_vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
