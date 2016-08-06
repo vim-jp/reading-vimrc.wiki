@@ -40,5 +40,6 @@ feelinglucky | 581 | thinca | | [リンク](https://github.com/feelinglucky/vimr
 hightman | 484 | thinca | | [リンク](https://github.com/hightman/vimrc/blob/master/vimrc)
 humiaozuzu | 268 | thinca | | [リンク](https://github.com/humiaozuzu/dot-vimrc/blob/master/vimrc)
 sheerun | 314 | thinca | | [リンク](https://github.com/sheerun/vimrc/blob/master/plugin/vimrc.vim)
+monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
