@@ -1,2 +1,3 @@
 - [公式ページ](http://vim-jp.org/reading-vimrc/)
 - [リクエスト](wiki/Request) - 読みたいvimrcのリクエストはこちらから
+- [vimrcアンチパターン](wiki/vimrcアンチパターン) - vimrc読書会でよく見られるvimrcのアンチパターンをまとめ
