@@ -35,7 +35,6 @@ tlhunter | 366 | thinca | | [リンク](https://github.com/tlhunter/vimrc/blob/m
 ruchee | 949 | thinca | | [リンク](https://github.com/ruchee/vimrc/blob/master/_vimrc)
 vgod | 341 | thinca | | [リンク](https://github.com/vgod/vimrc/blob/master/vimrc)
 hotoo | 876 | thinca | | [リンク](https://github.com/hotoo/vimrc/blob/master/vimrc)
-feelinglucky | 581 | thinca | | [リンク](https://github.com/feelinglucky/vimrc/blob/master/_vimrc)
 humiaozuzu | 268 | thinca | | [リンク](https://github.com/humiaozuzu/dot-vimrc/blob/master/vimrc)
 sheerun | 314 | thinca | | [リンク](https://github.com/sheerun/vimrc/blob/master/plugin/vimrc.vim)
 monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/master/.vimrc)
