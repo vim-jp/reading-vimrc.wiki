@@ -41,5 +41,6 @@ hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/v
 llh911001 | 327 | thinca | | [リンク](https://github.com/llh911001/vimrc/blob/master/.vimrc)
 yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob/master/vimrc)
 csouls | 297 | thinca | | [リンク](https://github.com/csouls/dotfiles/blob/master/homedot/vimrc)
+youchan | 358 | thinca | | [リンク](https://github.com/youchan/dotfiles/blob/master/_vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
