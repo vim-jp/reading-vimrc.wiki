@@ -41,5 +41,6 @@ llh911001 | 327 | thinca | | [リンク](https://github.com/llh911001/vimrc/blob
 yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob/master/vimrc)
 csouls | 297 | thinca | | [リンク](https://github.com/csouls/dotfiles/blob/master/homedot/vimrc)
 youchan | 358 | thinca | | [リンク](https://github.com/youchan/dotfiles/blob/master/_vimrc)
+kan | 203 | mattn | | [リンク](https://github.com/kan/dotfiles/blob/master/vim/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
