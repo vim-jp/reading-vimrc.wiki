@@ -25,7 +25,6 @@ bchretien      | 4568                   | thinca       |                        
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
 tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
-b4b4r07 | 3630 | haya14busa | | [リンク](https://github.com/b4b4r07/dotfiles/blob/master/.vimrc)
 Pyrohh | 385 | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles/blob/master/.vimrc)
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
