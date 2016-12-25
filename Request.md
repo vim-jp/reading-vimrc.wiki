@@ -38,5 +38,7 @@ yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob
 csouls | 297 | thinca | | [リンク](https://github.com/csouls/dotfiles/blob/master/homedot/vimrc)
 youchan | 358 | thinca | | [リンク](https://github.com/youchan/dotfiles/blob/master/_vimrc)
 valerybugakov | 615 | maxmellon | | [リンク](https://github.com/valerybugakov/dotfiles/blob/master/dots/.vimrc)
+suzuken | 380 | mattn |  | https://github.com/suzuken/dotfiles/blob/master/vimrc
 ...            | ...                    | ...          | ...                                                                                               | ...
+
 
