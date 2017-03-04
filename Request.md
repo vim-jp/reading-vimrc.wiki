@@ -35,7 +35,6 @@ monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/mas
 hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
 yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob/master/vimrc)
 csouls | 297 | thinca | | [リンク](https://github.com/csouls/dotfiles/blob/master/homedot/vimrc)
-kosukeKK | 415 | thinca | | [リンク](https://github.com/kosukeKK/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
 
