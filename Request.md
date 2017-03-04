@@ -20,7 +20,7 @@
 
 誰のvimrc?     | 登録時点の<br>行数(参考値) | リクエスト者 | 備考                                                                                          | URL
 ------------   | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
-pekepeke       | 7503                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
+pekepeke       | 8609                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
 bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/editor/vimrc)
 walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
 amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
