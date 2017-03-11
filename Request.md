@@ -30,7 +30,6 @@ dbarnett | 155 | haya14busa | | [リンク](https://github.com/dbarnett/dotfiles
 ayapi | 1633 | thinca | | [リンク](https://github.com/ayapi/dotfiles/blob/master/.vimrc)
 thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
 humiaozuzu | 268 | thinca | | [リンク](https://github.com/humiaozuzu/dot-vimrc/blob/master/vimrc)
-sheerun | 314 | thinca | | [リンク](https://github.com/sheerun/vimrc/blob/master/plugin/vimrc.vim)
 monnand | 239 | thinca | | [リンク](https://github.com/monnand/vimrc/blob/master/.vimrc)
 hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
 yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob/master/vimrc)
