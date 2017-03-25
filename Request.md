@@ -32,7 +32,6 @@ thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob
 humiaozuzu | 268 | thinca | | [リンク](https://github.com/humiaozuzu/dot-vimrc/blob/master/vimrc)
 hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
 yogsototh | 280 | thinca | | [リンク](https://github.com/yogsototh/vimrc/blob/master/vimrc)
-csouls | 297 | thinca | | [リンク](https://github.com/csouls/dotfiles/blob/master/homedot/vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
 
