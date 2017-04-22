@@ -376,6 +376,22 @@ augroup cs
 augroup END
 ```
 
+## コマンドのマッピング
+
+コマンドをマッピングする際の、`<C-u>` についてです。  
+以下の __悪いパターン__ では、`<C-l>` の前に数字キーの入力がある場合にエラーが発生してしまいます。  
+Vim によって挿入される範囲指定を `<C-u>` で削除し、誤って数字キーを入力してしまった場合でも正常に動作するようにします。  
+`:help c_CTRL-U` を参照してください。  
+
+__悪いパターン__
+```vim:
+nnoremap <C-l> :nohlsearch<CR><C-l>
+```
+
+__良いパターン__
+```vim:
+nnoremap <C-l> :<C-u>nohlsearch<CR><C-l>
+```
 
 [1]: http://vim-jp.org/reading-vimrc/
 [2]: https://github.com/vim-jp/vimdoc-ja/blob/master/doc/options.jax
