@@ -34,6 +34,7 @@ sabotenpillow | 868 | maxmellon | | [リンク](https://github.com/sabotenpillow
 Tatsuki-I | 253 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
 k1sul1 | 479 (分割) | maxmellon | | [リンク](https://github.com/k1sul1/dotfiles/blob/master/vimrc)
 zelphir | 451(分割) | maxmellon | neovim | [リンク](https://github.com/zelphir/.dotfiles/blob/master/neovim/init.vim)
+mgoldchild | 744(分割) | maxmellon | |[リンク](https://github.com/mgoldchild/dotfiles/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
 
