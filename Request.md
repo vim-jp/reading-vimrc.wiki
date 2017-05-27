@@ -31,6 +31,7 @@ hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/v
 Yatsuku | 364 | maxmellon | | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vimrc)
 shiotomo | 220(分割) | maxmellon | | [リンク](https://github.com/shiotomo/.vim/blob/master/.vimrc)
 sabotenpillow | 868 | maxmellon | | [リンク](https://github.com/sabotenpillow/.vim/blob/master/.vimrc)
+Tatsuki-I | 253 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
 ...            | ...                    | ...          | ...                                                                                               | ...
 
 
