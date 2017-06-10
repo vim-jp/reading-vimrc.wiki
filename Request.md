@@ -32,7 +32,6 @@ Yatsuku | 364 | maxmellon | | [リンク](https://github.com/Yatsuku/Dotfiles/bl
 shiotomo | 220(分割) | maxmellon | | [リンク](https://github.com/shiotomo/.vim/blob/master/.vimrc)
 Tatsuki-I | 253 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
 k1sul1 | 479 (分割) | maxmellon | | [リンク](https://github.com/k1sul1/dotfiles/blob/master/vimrc)
-zelphir | 451(分割) | maxmellon | neovim | [リンク](https://github.com/zelphir/.dotfiles/blob/master/neovim/init.vim)
 mgoldchild | 744(分割) | maxmellon | |[リンク](https://github.com/mgoldchild/dotfiles/blob/master/.vimrc)
 Julian | 831 | deris | |[リンク](https://github.com/Julian/dotfiles/blob/master/.vimrc)
 vimyum | 321 | thinca |  | [リンク](https://github.com/vimyum/vim-configs/blob/master/.vimrc)
