@@ -18,22 +18,22 @@
 
 ## リスト
 
-誰のvimrc?     | 登録時点の<br>行数(参考値) | リクエスト者 | 備考                                                                                          | URL
-------------   | ---------------------- | ------------ | ------------------------------------------------------------------------------------------------- | -----------------------------------------------------------------------
-pekepeke       | 8609                   | rbtnn        |                                                                                                   | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
-bchretien      | 4568                   | thinca       |                                                                                                   | [リンク](https://github.com/bchretien/dotfiles/blob/master/editor/vimrc)
-walialu | 103 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
-amix | 分割  | itchyny |  | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
-tacahilo | 378 | haya14busa | | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
-Pyrohh | 385 | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
-thawk | 3474 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
-hfuCN | 235 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
-Yatsuku | 364 | maxmellon | | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vimrc)
-shiotomo | 220(分割) | maxmellon | | [リンク](https://github.com/shiotomo/.vim/blob/master/.vimrc)
-Tatsuki-I | 253 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
-k1sul1 | 479 (分割) | maxmellon | | [リンク](https://github.com/k1sul1/dotfiles/blob/master/vimrc)
-vimyum | 321 | thinca |  | [リンク](https://github.com/vimyum/vim-configs/blob/master/.vimrc)
-uplus | 133 | thinca |  | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
-...            | ...                    | ...          | ...                                                                                               | ...
+誰のvimrc? | 最終確認時点での<br>行数(参考値) | リクエスト者 | 備考 | URL
+---------- | -------------------------------- | ------------ | ---- | ---
+pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
+bchretien | | thinca | 分割 | [リンク](https://github.com/bchretien/dotfiles/blob/master/editor/vimrc)
+walialu | 256 | thinca | 分割 | [リンク](https://github.com/walialu/vimfiles/blob/master/.vimrc)
+amix | | itchyny | 分割 | [リンク](https://github.com/amix/vimrc/blob/master/vimrcs)
+tacahilo | | haya14busa | 分割 | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
+Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
+thawk | 3278 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
+hfuCN | 246 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
+Yatsuku | 364 | maxmellon | リンク切れ | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vimrc)
+shiotomo | | maxmellon | 分割 | [リンク](https://github.com/shiotomo/.vim/blob/master/.vimrc)
+Tatsuki-I | 406 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
+k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/dotfiles/blob/master/vimrc)
+vimyum | 327 | thinca | | [リンク](https://github.com/vimyum/vim-configs/blob/master/.vimrc)
+uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
+... | ... | ... | ... | ...
 
 
