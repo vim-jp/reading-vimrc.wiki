@@ -30,7 +30,6 @@ thawk | 3278 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob
 hfuCN | 246 | thinca | nvimrc もあり | [リンク](https://github.com/hfuCN/vimrc/blob/master/vimrc)
 Yatsuku | 364 | maxmellon | リンク切れ | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vimrc)
 shiotomo | | maxmellon | 分割 | [リンク](https://github.com/shiotomo/.vim/blob/master/.vimrc)
-Tatsuki-I | 406 | maxmellon | | [リンク](https://github.com/Tatsuki-I/vimrc/blob/master/.vimrc)
 k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/dotfiles/blob/master/vimrc)
 vimyum | 327 | thinca | | [リンク](https://github.com/vimyum/vim-configs/blob/master/.vimrc)
 uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
