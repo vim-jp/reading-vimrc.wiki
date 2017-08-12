@@ -30,7 +30,6 @@ thawk | 3278 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob
 Yatsuku | 364 | maxmellon | | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vim/.vimrc)
 k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/.dotfiles/blob/master/.config/nvim/init.vim)
 uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
-Iruyan-Zak | | yoshitia | 分割 | [リンク](https://github.com/Iruyan-Zak/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
 
 
