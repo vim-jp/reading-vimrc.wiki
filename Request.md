@@ -27,7 +27,6 @@ amix | | itchyny | 分割 | [リンク](https://github.com/amix/vimrc/blob/maste
 tacahilo | | haya14busa | 分割 | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 thawk | 3278 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob/master/vimrc)
-Yatsuku | 364 | maxmellon | | [リンク](https://github.com/Yatsuku/Dotfiles/blob/master/.vim/.vimrc)
 k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/.dotfiles/blob/master/.config/nvim/init.vim)
 uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
 ... | ... | ... | ... | ...
