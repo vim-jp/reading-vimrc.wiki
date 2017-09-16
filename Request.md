@@ -33,6 +33,7 @@ diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira
 urbainvaes | 370 | ryunix |  | [リンク](https://github.com/urbainvaes/dotfiles/blob/master/vim/.vimrc)
 darookee | 650 | ryunix |  | [リンク](https://github.com/darookee/dotfiles/blob/master/vimrc)
 Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
+xuanduc987 | 328 | ryunix |  | [リンク](https://github.com/xuanduc987/dot-file/blob/master/vim/vimrc)
 ... | ... | ... | ... | ...
 
 
