@@ -32,6 +32,7 @@ bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/ma
 diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira/dotfiles/blob/master/vim/.vimrc)
 urbainvaes | 370 | ryunix |  | [リンク](https://github.com/urbainvaes/dotfiles/blob/master/vim/.vimrc)
 darookee | 650 | ryunix |  | [リンク](https://github.com/darookee/dotfiles/blob/master/vimrc)
+Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
 
 
