@@ -29,6 +29,7 @@ k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/.dotfiles/
 uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
 jgilchrist | 256 | ryunix |  | [リンク](https://github.com/jgilchrist/dotfiles/blob/master/vim/.vim/vimrc)
 bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
+diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira/dotfiles/blob/master/vim/.vimrc)
 ... | ... | ... | ... | ...
 
 
