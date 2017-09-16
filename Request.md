@@ -28,6 +28,7 @@ thawk | 3278 | toshi32tony3 | | [リンク](https://github.com/thawk/dotvim/blob
 k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/.dotfiles/blob/master/.config/nvim/init.vim)
 uplus | 133 | thinca | | [リンク](https://github.com/uplus/vimrc/blob/master/vimrc)
 jgilchrist | 256 | ryunix |  | [リンク](https://github.com/jgilchrist/dotfiles/blob/master/vim/.vim/vimrc)
+bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
