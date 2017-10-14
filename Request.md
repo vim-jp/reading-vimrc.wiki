@@ -35,6 +35,7 @@ xuanduc987 | 328 | ryunix |  | [リンク](https://github.com/xuanduc987/dot-fil
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
 patrickdappollonio | 666 | ryunix |  | [リンク](https://github.com/patrickdappollonio/dotfiles/blob/master/.vimrc)
 pfrcks | 236 | ryunix |  | [リンク](https://github.com/pfrcks/dotfiles/blob/master/vimrc)
+fatih | 472 | thinca |  | [リンク](https://github.com/fatih/dotfiles/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
