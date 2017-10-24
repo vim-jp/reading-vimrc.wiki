@@ -35,6 +35,7 @@ bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimr
 patrickdappollonio | 666 | ryunix |  | [リンク](https://github.com/patrickdappollonio/dotfiles/blob/master/.vimrc)
 pfrcks | 236 | ryunix |  | [リンク](https://github.com/pfrcks/dotfiles/blob/master/vimrc)
 fatih | 472 | thinca |  | [リンク](https://github.com/fatih/dotfiles/blob/master/vimrc)
+Zepprix | 348 | thinca |  | [リンク](https://github.com/Zepprix/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
 
 
