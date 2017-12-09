@@ -37,6 +37,7 @@ aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dot
 jsatk | 949 | thinca |  | [リンク](https://github.com/jsatk/dotfiles/blob/master/vimrc)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
 dabio | 183 | thinca |  | [リンク](https://github.com/dabio/dotfiles/blob/master/.vim/vimrc)
+GosuSan | 171 | thinca |  | [リンク](https://github.com/GosuSan/vimconfig/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
