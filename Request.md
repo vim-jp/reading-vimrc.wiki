@@ -35,6 +35,7 @@ pfrcks | 236 | ryunix |  | [リンク](https://github.com/pfrcks/dotfiles/blob/m
 Zepprix | 348 | thinca |  | [リンク](https://github.com/Zepprix/dotfiles/blob/master/.vimrc)
 aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 jsatk | 949 | thinca |  | [リンク](https://github.com/jsatk/dotfiles/blob/master/vimrc)
+ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
