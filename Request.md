@@ -46,6 +46,7 @@ Mathiasb17 | 216 | thinca |  | [リンク](https://github.com/Mathiasb17/mathias
 acepukas | 654 | thinca | 分割 | [リンク](https://github.com/acepukas/dotfiles/blob/master/vim/vimrc)
 Buhrietoe | 149 | thinca |  | [リンク](https://github.com/Buhrietoe/dotfiles/blob/master/.vimrc)
 eric-price | 129 | thinca |  | [リンク](https://github.com/eric-price/dotfiles/blob/master/.vimrc)
+izifortune | 377 | thinca |  | [リンク](https://github.com/izifortune/dotfiles/blob/master/.config/nvim/init.vim)
 ... | ... | ... | ... | ...
 
 
