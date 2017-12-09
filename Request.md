@@ -33,6 +33,7 @@ xuanduc987 | 328 | ryunix |  | [リンク](https://github.com/xuanduc987/dot-fil
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
 pfrcks | 236 | ryunix |  | [リンク](https://github.com/pfrcks/dotfiles/blob/master/vimrc)
 Zepprix | 348 | thinca |  | [リンク](https://github.com/Zepprix/dotfiles/blob/master/.vimrc)
+aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 ... | ... | ... | ... | ...
 
 
