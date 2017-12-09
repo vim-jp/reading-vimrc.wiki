@@ -36,6 +36,7 @@ Zepprix | 348 | thinca |  | [リンク](https://github.com/Zepprix/dotfiles/blob
 aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 jsatk | 949 | thinca |  | [リンク](https://github.com/jsatk/dotfiles/blob/master/vimrc)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
+dabio | 183 | thinca |  | [リンク](https://github.com/dabio/dotfiles/blob/master/.vim/vimrc)
 ... | ... | ... | ... | ...
 
 
