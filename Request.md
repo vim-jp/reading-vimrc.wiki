@@ -49,6 +49,7 @@ izifortune | 377 | thinca |  | [リンク](https://github.com/izifortune/dotfile
 dohq | 609 | thinca |  | [リンク](https://github.com/dohq/dotfiles/blob/master/.vimrc)
 zoopp | 311 | thinca |  | [リンク](https://github.com/zoopp/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
+kinbiko | 31 | thinca |  | [リンク](https://github.com/kinbiko/dotfiles/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
