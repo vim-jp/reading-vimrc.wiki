@@ -50,6 +50,7 @@ dohq | 609 | thinca |  | [リンク](https://github.com/dohq/dotfiles/blob/maste
 zoopp | 311 | thinca |  | [リンク](https://github.com/zoopp/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 kinbiko | 31 | thinca |  | [リンク](https://github.com/kinbiko/dotfiles/blob/master/vimrc)
+crowell | 141 | thinca |  | [リンク](https://github.com/crowell/dotfiles/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
