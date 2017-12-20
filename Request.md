@@ -51,6 +51,7 @@ italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfil
 kinbiko | 31 | thinca |  | [リンク](https://github.com/kinbiko/dotfiles/blob/master/vimrc)
 crowell | 141 | thinca |  | [リンク](https://github.com/crowell/dotfiles/blob/master/vimrc)
 sethwoodworth | 290 | thinca |  | [リンク](https://github.com/sethwoodworth/config-neovim/blob/master/init.vim)
+hananana | 823 | thinca |  | [リンク](https://github.com/hananana/dotfiles/blob/master/src/vimrc)
 ... | ... | ... | ... | ...
 
 
