@@ -31,7 +31,6 @@ darookee | 650 | ryunix |  | [リンク](https://github.com/darookee/dotfiles/bl
 Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
 pfrcks | 236 | ryunix |  | [リンク](https://github.com/pfrcks/dotfiles/blob/master/vimrc)
-Zepprix | 348 | thinca |  | [リンク](https://github.com/Zepprix/dotfiles/blob/master/.vimrc)
 aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 jsatk | 949 | thinca |  | [リンク](https://github.com/jsatk/dotfiles/blob/master/vimrc)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
