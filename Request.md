@@ -27,7 +27,6 @@ k1sul1 | | maxmellon | 分割 | [リンク](https://github.com/k1sul1/.dotfiles/
 bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
 diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira/dotfiles/blob/master/vim/.vimrc)
 urbainvaes | 370 | ryunix |  | [リンク](https://github.com/urbainvaes/dotfiles/blob/master/vim/.vimrc)
-darookee | 650 | ryunix |  | [リンク](https://github.com/darookee/dotfiles/blob/master/vimrc)
 Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
 aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
