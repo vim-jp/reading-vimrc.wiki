@@ -41,7 +41,6 @@ acepukas | 654 | thinca | 分割 | [リンク](https://github.com/acepukas/dotfi
 Buhrietoe | 149 | thinca |  | [リンク](https://github.com/Buhrietoe/dotfiles/blob/master/.vimrc)
 eric-price | 129 | thinca |  | [リンク](https://github.com/eric-price/dotfiles/blob/master/.vimrc)
 dohq | 609 | thinca |  | [リンク](https://github.com/dohq/dotfiles/blob/master/.vimrc)
-zoopp | 311 | thinca |  | [リンク](https://github.com/zoopp/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 kinbiko | 31 | thinca |  | [リンク](https://github.com/kinbiko/dotfiles/blob/master/vimrc)
 crowell | 141 | thinca |  | [リンク](https://github.com/crowell/dotfiles/blob/master/vimrc)
