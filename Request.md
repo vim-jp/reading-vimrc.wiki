@@ -49,7 +49,7 @@ hananana | 823 | thinca |  | [リンク](https://github.com/hananana/dotfiles/bl
 fuqunaga | 262 | ysaito8015 |  | [リンク](https://gist.github.com/fuqunaga/878369fbe3c34aa14d2e063f2be84816)
 pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230874)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
-ueaner | 385 | ysaito8015 |  | [リンク](https://github.com/ueaner/vimrc/blob/master/vimrc)
+ueaner | 385 | ysaito8015 | 分割 | [リンク](https://github.com/ueaner/vimrc/blob/master/vimrc)
 ... | ... | ... | ... | ...
 
 
