@@ -28,7 +28,7 @@ diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira
 urbainvaes | 370 | ryunix |  | [リンク](https://github.com/urbainvaes/dotfiles/blob/master/vim/.vimrc)
 Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
-aramisgithub | 362 | thinca |  | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/nvim/.config/nvim/init.vim)
+aramisgithub | 362 | thinca | 分割 | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/config/nvim/init.vim)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
 dabio | 183 | thinca |  | [リンク](https://github.com/dabio/dotfiles/blob/master/.vim/vimrc)
 GosuSan | 171 | thinca |  | [リンク](https://github.com/GosuSan/vimconfig/blob/master/vimrc)
