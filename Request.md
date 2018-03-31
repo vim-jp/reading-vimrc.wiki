@@ -24,7 +24,6 @@ pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blo
 tacahilo | | haya14busa | 第265回 分割 | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
-diegoholiveira | 208 | ryunix |  | [リンク](https://github.com/diegoholiveira/dotfiles/blob/master/vim/.vimrc)
 urbainvaes | 370 | ryunix |  | [リンク](https://github.com/urbainvaes/dotfiles/blob/master/vim/.vimrc)
 Emiller88 | 176 | ryunix |  | [リンク](https://github.com/Emiller88/dotfiles/blob/master/.vimrc)
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
