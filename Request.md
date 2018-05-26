@@ -33,7 +33,6 @@ GosuSan | 171 | thinca |  | [リンク](https://github.com/GosuSan/vimconfig/blo
 anders-dc | 31 | thinca | 分割 | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 p1xelHer0 | 44 | thinca | 分割 | [リンク](https://github.com/p1xelHer0/dotfiles/blob/master/conf/neovim/.vimrc)
 vladovidiu | 104 | thinca | plugin部分分割 | [リンク](https://github.com/vladovidiu/dotfiles/blob/master/nvim/init.vim)
-Buhrietoe | 149 | thinca |  | [リンク](https://github.com/Buhrietoe/dotfiles/blob/master/.vimrc)
 eric-price | 129 | thinca |  | [リンク](https://github.com/eric-price/dotfiles/blob/master/.vimrc)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 kinbiko | 31 | thinca |  | [リンク](https://github.com/kinbiko/dotfiles/blob/master/vimrc)
