@@ -25,7 +25,7 @@ tacahilo | | haya14busa | 第265回 分割 | [リンク](https://github.com/taca
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
 bdd | 208 | ryunix |  | [リンク](https://github.com/bdd/.vim/blob/master/vimrc)
-aramisgithub | 362 | thinca | 分割 | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/config/nvim/init.vim)
+aramisgithub | 341 | thinca | 分割 | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/xdg/nvim/nvim/init.vim)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
 dabio | 183 | thinca |  | [リンク](https://github.com/dabio/dotfiles/blob/master/.vim/vimrc)
 GosuSan | 171 | thinca |  | [リンク](https://github.com/GosuSan/vimconfig/blob/master/vimrc)
