@@ -26,7 +26,6 @@ Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/
 bongoman | 136 | ryunix |  | [リンク](https://github.com/bongoman/vim/blob/master/vimrc)
 aramisgithub | 341 | thinca | 分割 | [リンク](https://github.com/aramisgithub/dotfiles/blob/master/xdg/nvim/nvim/init.vim)
 ngrande | 147 | thinca |  | [リンク](https://github.com/ngrande/vim/blob/master/vimrc)
-dabio | 183 | thinca |  | [リンク](https://github.com/dabio/dotfiles/blob/master/.vim/vimrc)
 anders-dc | 31 | thinca | 分割 | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 p1xelHer0 | 44 | thinca | 分割 | [リンク](https://github.com/p1xelHer0/dotfiles/blob/master/conf/neovim/.vimrc)
 vladovidiu | 104 | thinca | plugin部分分割 | [リンク](https://github.com/vladovidiu/dotfiles/blob/master/nvim/init.vim)
