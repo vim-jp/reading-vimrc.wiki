@@ -36,6 +36,7 @@ fuqunaga | 262 | ysaito8015 |  | [リンク](https://gist.github.com/fuqunaga/87
 pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230874)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 aoyama-val | 3070 | kuuote |  | [リンク](https://github.com/aoyama-val/dot/blob/master/etc/.vim/.vimrc)
+lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 ... | ... | ... | ... | ...
 
 
