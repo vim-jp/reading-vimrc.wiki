@@ -35,4 +35,5 @@ aoyama-val | 3070 | kuuote |  | [リンク](https://github.com/aoyama-val/dot/bl
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 astrorobot110 | |  astrorobot110 | 分割 | [リンク](https://github.com/astrorobot110/myvimrc)
+yaasita | 306 | thinca |  | [リンク](https://github.com/yaasita/myvimrc/blob/master/plugin/myvimrc.vim)
 ... | ... | ... | ... | ...
