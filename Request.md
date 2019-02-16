@@ -21,7 +21,6 @@
 誰のvimrc? | 最終確認時点での<br>行数(参考値) | リクエスト者 | 備考 | URL
 ---------- | -------------------------------- | ------------ | ---- | ---
 pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
-tacahilo | | haya14busa | 第265回 分割 | [リンク](https://github.com/tacahilo/.vim/blob/master/vimrc)
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 anders-dc | 31 | thinca | 分割 | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 p1xelHer0 | 44 | thinca | 分割 | [リンク](https://github.com/p1xelHer0/dotfiles/blob/master/conf/neovim/.vimrc)
