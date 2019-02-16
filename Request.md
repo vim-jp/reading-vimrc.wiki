@@ -23,7 +23,6 @@
 pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 anders-dc | 31 | thinca | 分割 | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
-p1xelHer0 | 44 | thinca | 分割 | [リンク](https://github.com/p1xelHer0/dotfiles/blob/master/conf/neovim/.vimrc)
 vladovidiu | 104 | thinca | plugin部分分割 | [リンク](https://github.com/vladovidiu/dotfiles/blob/master/nvim/init.vim)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 fuqunaga | 262 | ysaito8015 |  | [リンク](https://gist.github.com/fuqunaga/878369fbe3c34aa14d2e063f2be84816)
