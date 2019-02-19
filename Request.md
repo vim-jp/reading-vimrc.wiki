@@ -32,4 +32,5 @@ aoyama-val | 3070 | kuuote |  | [リンク](https://github.com/aoyama-val/dot/bl
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 p1v0t | 185 | thinca |  | [リンク](https://github.com/p1v0t/dotfiles/blob/master/.vimrc)
+rinx | 3465 | ujihisa || [りンク](https://github.com/rinx/dotfiles/blob/master/vimrc)
 ... | ... | ... | ... | ...
