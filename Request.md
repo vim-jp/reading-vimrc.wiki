@@ -34,4 +34,5 @@ hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob
 p1v0t | 185 | thinca |  | [リンク](https://github.com/p1v0t/dotfiles/blob/master/.vimrc)
 rinx | 3465 | ujihisa || [りンク](https://github.com/rinx/dotfiles/blob/master/vimrc)
 lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotvim/blob/master/vimrc)
+[hrsh7th](https://github.com/hrsh7th) | 1054 | lighttiger2505 | | [リンク](https://github.com/hrsh7th/dotfiles/blob/master/nvim/init.vim)
 ... | ... | ... | ... | ...
