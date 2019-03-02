@@ -31,7 +31,6 @@ gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault
 aoyama-val | 3070 | kuuote |  | [リンク](https://github.com/aoyama-val/dot/blob/master/etc/.vim/.vimrc)
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
-p1v0t | 185 | thinca |  | [リンク](https://github.com/p1v0t/dotfiles/blob/master/.vimrc)
 rinx | 3465 | ujihisa || [りンク](https://github.com/rinx/dotfiles/blob/master/vimrc)
 lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotvim/blob/master/vimrc)
 [hrsh7th](https://github.com/hrsh7th) | 1054 | lighttiger2505 | | [リンク](https://github.com/hrsh7th/dotfiles/blob/master/nvim/init.vim)
