@@ -28,7 +28,6 @@ italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfil
 fuqunaga | 262 | ysaito8015 |  | [リンク](https://gist.github.com/fuqunaga/878369fbe3c34aa14d2e063f2be84816)
 pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230874)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
-aoyama-val | 3070 | kuuote |  | [リンク](https://github.com/aoyama-val/dot/blob/master/etc/.vim/.vimrc)
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 rinx | 3465 | ujihisa || [りンク](https://github.com/rinx/dotfiles/blob/master/vimrc)
