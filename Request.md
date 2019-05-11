@@ -32,4 +32,5 @@ hakehash | 55 | hakehash |  | [リンク](https://github.com/hakehash/vimrc/blob
 lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotvim/blob/master/vimrc)
 [hrsh7th](https://github.com/hrsh7th) | 1054 | lighttiger2505 | | [リンク](https://github.com/hrsh7th/dotfiles/blob/master/nvim/init.vim)
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
+non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
 ... | ... | ... | ... | ...
