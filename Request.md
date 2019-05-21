@@ -34,4 +34,5 @@ lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotv
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
 CharlesGueunet | 171 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/CharlesGueunet/vimmic/blob/master/.vimrc)
+risto24 | 309 | thinca |  | [リンク](https://github.com/risto24/vim-setting/blob/master/vimrc)
 ... | ... | ... | ... | ...
