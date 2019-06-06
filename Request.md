@@ -37,4 +37,5 @@ CharlesGueunet | 171 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://githu
 Kaminari-Y | 290 | thinca |  | [リンク](https://github.com/Kaminari-Y/dotfiles/blob/master/home/.vimrc)
 xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/blob/master/vimrc)
 sakunyo | 173 | thinca |  | [リンク](https://github.com/sakunyo/misc/blob/master/.vimrc)
+S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
