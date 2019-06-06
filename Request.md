@@ -40,4 +40,5 @@ sakunyo | 173 | thinca |  | [リンク](https://github.com/sakunyo/misc/blob/mas
 S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
 muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_files/blob/master/.vimrc)
 takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/blob/master/dotfiles/.vimrc)
+systarou | 231 | thinca |  | [リンク](https://github.com/systarou/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
