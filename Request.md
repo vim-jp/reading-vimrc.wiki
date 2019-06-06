@@ -35,4 +35,5 @@ martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](
 non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
 CharlesGueunet | 171 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/CharlesGueunet/vimmic/blob/master/.vimrc)
 Kaminari-Y | 290 | thinca |  | [リンク](https://github.com/Kaminari-Y/dotfiles/blob/master/home/.vimrc)
+xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/blob/master/vimrc)
 ... | ... | ... | ... | ...
