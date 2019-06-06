@@ -39,4 +39,5 @@ xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/
 sakunyo | 173 | thinca |  | [リンク](https://github.com/sakunyo/misc/blob/master/.vimrc)
 S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
 muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_files/blob/master/.vimrc)
+takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/blob/master/dotfiles/.vimrc)
 ... | ... | ... | ... | ...
