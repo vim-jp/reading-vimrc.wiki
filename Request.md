@@ -41,4 +41,5 @@ S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob
 muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_files/blob/master/.vimrc)
 takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/blob/master/dotfiles/.vimrc)
 systarou | 231 | thinca |  | [リンク](https://github.com/systarou/dotfiles/blob/master/.vimrc)
+jspitkin | 156 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/jspitkin/dot-files/blob/master/.vimrc)
 ... | ... | ... | ... | ...
