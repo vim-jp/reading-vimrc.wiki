@@ -41,5 +41,4 @@ muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_file
 takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/blob/master/dotfiles/.vimrc)
 systarou | 231 | thinca |  | [リンク](https://github.com/systarou/dotfiles/blob/master/.vimrc)
 jspitkin | 156 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/jspitkin/dot-files/blob/master/.vimrc)
-tsuyoshicho | 1122 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/tsuyoshicho/vimrc-reading/blob/reading-20190609/.vimrc)
 ... | ... | ... | ... | ...
