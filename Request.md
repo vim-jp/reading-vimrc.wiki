@@ -33,7 +33,6 @@ lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotv
 [hrsh7th](https://github.com/hrsh7th) | 1054 | lighttiger2505 | | [リンク](https://github.com/hrsh7th/dotfiles/blob/master/nvim/init.vim)
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
-Kaminari-Y | 290 | thinca |  | [リンク](https://github.com/Kaminari-Y/dotfiles/blob/master/home/.vimrc)
 xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/blob/master/vimrc)
 sakunyo | 173 | thinca |  | [リンク](https://github.com/sakunyo/misc/blob/master/.vimrc)
 S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
