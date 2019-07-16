@@ -41,4 +41,5 @@ takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/bl
 jspitkin | 156 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/jspitkin/dot-files/blob/master/.vimrc)
 hattya | 785 | thinca |  | [リンク](https://github.com/hattya/dotfiles/blob/master/master/vimfiles/vimrc)
 choplin | 1077 | thinca |  | [リンク](https://github.com/choplin/dotfiles/blob/master/_vimrc)
+Tumbler | 1323 | thinca |  | [リンク](https://github.com/Tumbler/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
