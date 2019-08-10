@@ -42,5 +42,4 @@ jspitkin | 156 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/
 hattya | 785 | thinca |  | [リンク](https://github.com/hattya/dotfiles/blob/master/master/vimfiles/vimrc)
 choplin | 1077 | thinca |  | [リンク](https://github.com/choplin/dotfiles/blob/master/_vimrc)
 bitoku | 186 | thinca |  | [リンク](https://github.com/bitoku/dotfiles/blob/master/vimrc)
-0Delta | 312 | 0Delta | 分割 | [リンク](https://github.com/0Delta/vimrc)
 ... | ... | ... | ... | ...
