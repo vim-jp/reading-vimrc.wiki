@@ -29,7 +29,6 @@ pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
-lilydjwg | 1139 | kuuote | 分割 | [リンク](https://github.com/lilydjwg/dotvim/blob/master/vimrc)
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
 xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/blob/master/vimrc)
