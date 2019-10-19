@@ -31,7 +31,6 @@ lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 non258 | 143 | thinca |  | [リンク](https://github.com/non258/dotfiles/blob/master/nvim/init.vim)
-xengineer | 110 | thinca |  | [リンク](https://github.com/xengineer/dotfiles/blob/master/vimrc)
 sakunyo | 173 | thinca |  | [リンク](https://github.com/sakunyo/misc/blob/master/.vimrc)
 S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
 muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_files/blob/master/.vimrc)
