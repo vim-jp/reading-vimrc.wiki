@@ -36,7 +36,6 @@ S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob
 muramount | 194 | thinca |  | [リンク](https://github.com/muramount/conf_files/blob/master/.vimrc)
 takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/blob/master/dotfiles/.vimrc)
 jspitkin | 156 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/jspitkin/dot-files/blob/master/.vimrc)
-hattya | 785 | thinca |  | [リンク](https://github.com/hattya/dotfiles/blob/master/master/vimfiles/vimrc)
 choplin | 1077 | thinca |  | [リンク](https://github.com/choplin/dotfiles/blob/master/_vimrc)
 bitoku | 186 | thinca |  | [リンク](https://github.com/bitoku/dotfiles/blob/master/vimrc)
 yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
