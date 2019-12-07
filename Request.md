@@ -36,4 +36,5 @@ takasuka | 126 | thinca |  | [リンク](https://github.com/takasuka/Settings/bl
 choplin | 1077 | thinca |  | [リンク](https://github.com/choplin/dotfiles/blob/master/_vimrc)
 bitoku | 186 | thinca |  | [リンク](https://github.com/bitoku/dotfiles/blob/master/vimrc)
 yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
+jiroshin | 142 | thinca |  | [リンク](https://github.com/jiroshin/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
