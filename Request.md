@@ -32,7 +32,6 @@ hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vim
 martin-svk | 1147 | reireias | star多めのリポジトリより | [リンク](https://github.com/martin-svk/dot-files/blob/master/neovim/init.vim)
 S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob/master/.vimrc)
 choplin | 1077 | thinca |  | [リンク](https://github.com/choplin/dotfiles/blob/master/_vimrc)
-bitoku | 186 | thinca |  | [リンク](https://github.com/bitoku/dotfiles/blob/master/vimrc)
 yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
 jiroshin | 142 | thinca |  | [リンク](https://github.com/jiroshin/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
