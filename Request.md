@@ -32,4 +32,5 @@ S035779 | 139 | thinca |  | [リンク](https://github.com/S035779/dotfiles/blob
 yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
 jiroshin | 142 | thinca |  | [リンク](https://github.com/jiroshin/dotfiles/blob/master/.vimrc)
 dkarter | 1349 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/dkarter/dotfiles/blob/69736a748e80194315b40e8f188d8525daa0d689/vimrc)
+LumaKernel |  | hokorobi | 分割 | [リンク](https://github.com/LumaKernel/dotfiles/blob/master/init.vim)
 ... | ... | ... | ... | ...
