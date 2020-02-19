@@ -33,4 +33,5 @@ jiroshin | 142 | thinca |  | [リンク](https://github.com/jiroshin/dotfiles/bl
 dkarter | 1349 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/dkarter/dotfiles/blob/69736a748e80194315b40e8f188d8525daa0d689/vimrc)
 LumaKernel |  | hokorobi | 分割 | [リンク](https://github.com/LumaKernel/dotfiles/blob/master/init.vim)
 cohama | 1182 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/cohama/.vim/blob/master/init.vim)
+mnishz | 674 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/mnishz/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
