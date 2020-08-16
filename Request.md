@@ -30,4 +30,5 @@ lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
 jiroshin | 142 | thinca |  | [リンク](https://github.com/jiroshin/dotfiles/blob/master/.vimrc)
+takker99 | 20 | thinca |  | [リンク](https://github.com/takker99/dotfiles/blob/develop/nvim/init.vim)
 ... | ... | ... | ... | ...
