@@ -32,8 +32,8 @@ yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざ�
 jiroshin | 199 | thinca | dein 用 toml あり。 | [リンク](https://github.com/jiroshin/dotfiles/blob/master/vim/.vimrc)
 takker99 | 20 | thinca |  | [リンク](https://github.com/takker99/dotfiles/blob/develop/nvim/init.vim)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
-GGCristo | 783 | Yuta Katayama (yutakatay) |  | [リンク](https://github.com/GGCristo/dotfiles/blob/master/.vimrc)
-jeremyckahn | 542 | Yuta Katayama (yutakatay) |  | [リンク](https://github.com/jeremyckahn/dotfiles/blob/master/.vimrc)
-antonk52 | 605 | Yuta Katayama (yutakatay) |  | [リンク](https://github.com/antonk52/dot-files/blob/master/.vimrc)
-mattboehm | 507 | Yuta Katayama (yutakatay) |  | [リンク](https://github.com/mattboehm/dotfiles/blob/master/vim/vimrc)
+GGCristo | 783 | yutakatay | １ファイル短め更新日新しめなので箸休めに | [リンク](https://github.com/GGCristo/dotfiles/blob/master/.vimrc)
+jeremyckahn | 542 | yutakatay | １ファイル短め更新日新しめなので箸休めに | [リンク](https://github.com/jeremyckahn/dotfiles/blob/master/.vimrc)
+antonk52 | 605 | yutakatay | １ファイル短め更新日新しめなので箸休めに | [リンク](https://github.com/antonk52/dot-files/blob/master/.vimrc)
+mattboehm | 507 | yutakatay | １ファイル短め更新日新しめなので箸休めに | [リンク](https://github.com/mattboehm/dotfiles/blob/master/vim/vimrc)
 ... | ... | ... | ... | ...
