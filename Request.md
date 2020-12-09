@@ -35,4 +35,5 @@ vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/ma
 antonk52 | 605 | yutakatay | １ファイル短め更新日新しめなので箸休めに | [リンク](https://github.com/antonk52/dot-files/blob/master/.vimrc)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 tristanchase | 274 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/tristanchase/dotfiles/blob/master/vimrc)
+aonemd | 150 | thinca |  | [リンク](https://github.com/aonemd/aaku/blob/master/vim/vimrc)
 ... | ... | ... | ... | ...
