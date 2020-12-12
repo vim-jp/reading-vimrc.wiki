@@ -36,4 +36,5 @@ antonk52 | 605 | yutakatay | １ファイル短め更新日新しめなので箸
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 tristanchase | 274 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/tristanchase/dotfiles/blob/master/vimrc)
 aonemd | 150 | thinca |  | [リンク](https://github.com/aonemd/aaku/blob/master/vim/vimrc)
+ompugao |  | hokorobi |  | [リンク](https://github.com/ompugao/vim-bundle)
 ... | ... | ... | ... | ...
