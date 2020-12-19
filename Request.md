@@ -28,7 +28,6 @@ pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
-yutakatay | 4574 | hokorobi | 分割。行数は分割ファイル全体をざっくり合計 | [リンク](https://github.com/yutakatay/dotfiles/blob/master/.vimrc)
 jiroshin | 199 | thinca | dein 用 toml あり。 | [リンク](https://github.com/jiroshin/dotfiles/blob/master/vim/.vimrc)
 takker99 | 20 | thinca |  | [リンク](https://github.com/takker99/dotfiles/blob/develop/nvim/init.vim)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
