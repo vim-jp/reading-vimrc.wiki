@@ -34,5 +34,4 @@ antonk52 | 605 | yutakatay | １ファイル短め更新日新しめなので箸
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 ompugao |  | hokorobi |  | [リンク](https://github.com/ompugao/vim-bundle)
 uhooi |  | hokorobi |  | [リンク](https://github.com/uhooi/dotfiles)
-tsuyoshicho | 2196 | Tsuyoshi CHO (tsuyoshicho) | 前回は `.vimrc` / `.gvimrc` だったので `.vim/rc/*.toml` を主体におねがいします。 | [リンク](https://github.com/tsuyoshicho/vimrc-reading)
 ... | ... | ... | ... | ...
