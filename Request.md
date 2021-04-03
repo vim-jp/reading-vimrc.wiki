@@ -31,6 +31,5 @@ hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vim
 jiroshin | 199 | thinca | dein 用 toml あり。 | [リンク](https://github.com/jiroshin/dotfiles/blob/master/vim/.vimrc)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
-ompugao |  | hokorobi |  | [リンク](https://github.com/ompugao/vim-bundle)
 uhooi |  | hokorobi |  | [リンク](https://github.com/uhooi/dotfiles)
 ... | ... | ... | ... | ...
