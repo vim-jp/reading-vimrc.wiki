@@ -26,7 +26,6 @@ anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 pesblog | 199 | ysaito8015 |  | [リンク](https://gist.github.com/pesblog/6230874)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
-lymslive | 96 | thinca | 分割 | [リンク](https://github.com/lymslive/dotvim/blob/master/start/main.vim)
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
