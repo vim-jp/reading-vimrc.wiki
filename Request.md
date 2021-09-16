@@ -31,4 +31,5 @@ vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/ma
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 uhooi |  | hokorobi |  | [リンク](https://github.com/uhooi/dotfiles)
 Jared | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master/vim/.vimrc)
+nmacatangay | 422 | thinca |  | [リンク](https://github.com/nmacatangay/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
