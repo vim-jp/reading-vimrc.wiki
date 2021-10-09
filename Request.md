@@ -33,4 +33,5 @@ Jared | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master
 nmacatangay | 422 | thinca |  | [リンク](https://github.com/nmacatangay/dotfiles/blob/master/.vimrc)
 Shougo | | hokorobi | 分割 | [リンク](https://github.com/Shougo/shougo-s-github/blob/master/vim/rc/vimrc)
 romgrk | | kuuote | 分割 | [リンク](https://github.com/romgrk/nvim/blob/master/init.vim)
+lighttiger2505 | 61 | kuuote |  | [リンク](https://github.com/lighttiger2505/.dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
