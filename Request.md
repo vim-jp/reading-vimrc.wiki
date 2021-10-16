@@ -31,7 +31,6 @@ vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/ma
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 Jared | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master/vim/.vimrc)
 nmacatangay | 422 | thinca |  | [リンク](https://github.com/nmacatangay/dotfiles/blob/master/.vimrc)
-Shougo | | hokorobi | 分割 | [リンク](https://github.com/Shougo/shougo-s-github/blob/master/vim/rc/vimrc)
 romgrk | | kuuote | 分割 | [リンク](https://github.com/romgrk/nvim/blob/master/init.vim)
 lighttiger2505 | 61 | uhooi |  | [リンク](https://github.com/lighttiger2505/.dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
