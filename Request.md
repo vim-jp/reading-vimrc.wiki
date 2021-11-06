@@ -32,5 +32,4 @@ hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github
 Jared | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master/vim/.vimrc)
 nmacatangay | 422 | thinca |  | [リンク](https://github.com/nmacatangay/dotfiles/blob/master/.vimrc)
 romgrk | | kuuote | 分割 | [リンク](https://github.com/romgrk/nvim/blob/master/init.vim)
-lighttiger2505 | 61 | uhooi |  | [リンク](https://github.com/lighttiger2505/.dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
