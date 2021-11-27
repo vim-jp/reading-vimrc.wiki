@@ -398,6 +398,18 @@ nnoremap <C-l> :<C-u>nohlsearch<CR><C-l>
 マップコマンドの中には `map(noremap)` や `vmap(vnoremap)` がありますが、これらのコマンドは複数のモードに一気にマッピングを定義するため、不用意に使うと望んでいないモードのマッピングを破壊します。
 少し面倒ではありますが、`nmap(nnoremap)` や `xmap(xnoremap)` や `omap(onoremap)` や `smap(snoremap)` を使用して個別に定義をした方がいいでしょう。詳しくは `:help map-overview` もしくは `:help map-table` を参照してください。
 
+__悪いパターン__
+```vim:
+" オペレータ待機モードや選択モードで予期しない動作をする
+noremap ; :
+```
+
+__良いパターン__
+```vim:
+nnoremap ; :
+xnoremap ; :
+```
+
 [1]: http://vim-jp.org/reading-vimrc/
 [2]: https://github.com/vim-jp/vimdoc-ja/blob/master/doc/options.jax
 [3]: https://atnd.org/events/33746
