@@ -396,7 +396,7 @@ nnoremap <C-l> :<C-u>nohlsearch<CR><C-l>
 ## 影響範囲の広いマッピング
 
 マップコマンドの中には `map(noremap)` や `vmap(vnoremap)` がありますが、これらのコマンドは複数のモードに一気にマッピングを定義するため、不用意に使うと望んでいないモードのマッピングを破壊します。
-少し面倒ではありますが、`nmap(nnoremap)` や `xmap(xnoremap)` や `omap(onoremap)` を使用して個別に定義をした方がいいでしょう。詳しくは `:help map-overview` もしくは `:help map-table` を参照してください。
+少し面倒ではありますが、`nmap(nnoremap)` や `xmap(xnoremap)` や `omap(onoremap)` や `smap(snoremap)` を使用して個別に定義をした方がいいでしょう。詳しくは `:help map-overview` もしくは `:help map-table` を参照してください。
 
 [1]: http://vim-jp.org/reading-vimrc/
 [2]: https://github.com/vim-jp/vimdoc-ja/blob/master/doc/options.jax
