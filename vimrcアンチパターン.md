@@ -327,6 +327,8 @@ inoremap <C-i> <C-o><C-i>
 ```
 (上記の記事のコードをそのまま引用)
 
+この挙動の理由について書かれた記事もありますので参考までにどうぞ
+[端末アプリで Ctrl-[ が Esc になる理由](https://tyru.hatenablog.com/entry/2018/10/04/151740)
 
 ## `g:vim_indent_cont`
 
