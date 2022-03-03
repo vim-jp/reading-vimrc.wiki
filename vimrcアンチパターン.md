@@ -201,6 +201,17 @@ __例__
 その他のマッピングでは展開されないマップを使う方がよいでしょう。
 当然、意図的に展開されるマップを使うなら全くもって問題ないです。
 
+なお、Vim 8.2.4498 及び Neovim nightly(#16969 より) で `<Plug>` マッピングに限り `noremap` で定義しても展開されるようになりました。
+今までは以下のような定義をする際(例はコミットより)、nmapの方の定義しかできず `<Plug>` マッピングに続いて何かをしたい際には remap されているか気を遣う必要がありました。(`<script>` を使って頑張れば分離を実現できないことはない)
+これからは `noremap` の方の定義が期待通りに動くようになります。
+
+__例__
+```vim:
+nnoremap <Plug>(Increase_x) <Cmd>let g:foo += 1<CR>
+nnoremap x <Nop>
+nmap <F4> x<Plug>(Increase_x)x
+nnoremap <F5> x<Plug>(Increase_x)x
+```
 
 ## 実は必要のない`set nocompatible`
 
@@ -416,4 +427,3 @@ xnoremap ; :
 [2]: https://github.com/vim-jp/vimdoc-ja/blob/master/doc/options.jax
 [3]: https://atnd.org/events/33746
 [4]: http://d.hatena.ne.jp/thinca/20130513/1368385494
-
