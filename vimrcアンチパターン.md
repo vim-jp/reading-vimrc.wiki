@@ -438,3 +438,23 @@ xnoremap ; :
 [2]: https://github.com/vim-jp/vimdoc-ja/blob/master/doc/options.jax
 [3]: https://atnd.org/events/33746
 [4]: http://d.hatena.ne.jp/thinca/20130513/1368385494
+
+## マッピングのnowait
+
+`map` コマンドが受け付ける &lt;nowait&gt; は &lt;buffer&gt; とともに利用して、バッファローカルマッピングしたときに意味がある。
+グローバルの複数マッピング間では機能しない。
+
+__悪いパターン__
+```vim:
+" a だけだと待ちになる
+nnoremap <nowait> a <cmd>echo 'short'<cr>
+nnoremap aa <cmd>echo 'long'<cr>
+```
+
+__良いパターン__
+```vim:
+" a だけで即座に発動する
+nnoremap <nowait><buffer> a <cmd>echo 'short'<cr>
+nnoremap aa <cmd>echo 'long'<cr>
+```
+
