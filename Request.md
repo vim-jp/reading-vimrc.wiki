@@ -28,5 +28,5 @@ gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault
 hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
-Jared | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master/vim/.vimrc)
+jarednorman | 171 | ujihisa | | [link](https://github.com/jarednorman/conf/blob/master/vim/.vimrc)
 ... | ... | ... | ... | ...
