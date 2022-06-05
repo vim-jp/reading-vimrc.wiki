@@ -25,7 +25,7 @@ Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/
 anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
-hakehash | 126 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
+hakehash | 1350 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 ... | ... | ... | ... | ...
