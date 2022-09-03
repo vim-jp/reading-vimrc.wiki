@@ -23,7 +23,6 @@
 pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blob/master/.vimrc)
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
-italovieira | 60 | thinca |  | [リンク](https://github.com/italovieira/dotfiles/blob/master/nvim/.config/nvim/init.vim)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 hakehash | 1350 | hakehash | 分割 | [リンク](https://github.com/hakehash/vimrc/blob/master/.vimrc)
 vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
