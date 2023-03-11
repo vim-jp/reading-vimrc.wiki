@@ -30,5 +30,4 @@ hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github
 Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/blob/master/vimrc)
 lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
 ukiuki-engineer | 248 | thinca |  | [リンク](https://github.com/ukiuki-engineer/_vim/blob/master/.vimrc)
-ompugao | 969 | hokorobi |  | [リンク](https://github.com/ompugao/vim-bundle/blob/master/vimrc)
 ... | ... | ... | ... | ...
