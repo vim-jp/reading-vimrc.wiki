@@ -29,5 +29,5 @@ vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/ma
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/blob/master/vimrc)
 lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
-ukiuki-engineer | 248 | thinca |  | [リンク](https://github.com/ukiuki-engineer/nvim)
+ukiuki-engineer | 795 | thinca |  | [リンク](https://github.com/ukiuki-engineer/nvim)
 ... | ... | ... | ... | ...
