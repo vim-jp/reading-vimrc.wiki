@@ -24,8 +24,9 @@ pekepeke | 8628 | rbtnn | | [リンク](https://github.com/pekepeke/dotfiles/blo
 Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/dotfiles/blob/master/configs/.nvim/nvimrc)
 anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
-vigoux | 70 | thinca |  | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
+vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 hantaotaohan | 1520 | Tsuyoshi CHO (tsuyoshicho) |  | [リンク](https://github.com/hantaotaohan/dotfiles/blob/master/.vimrc)
 Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/blob/master/vimrc)
-lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
+lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リンク切れ 2023-05-27 確認 | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
+Nanashi. |  | hokorobi | 「ネタ無くなったら｣と発言されていたので勝手に入れときます。 | [リンク](https://github.com/sevenc-nanashi/dotfiles/tree/main/neovim)
 ... | ... | ... | ... | ...
