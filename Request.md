@@ -30,4 +30,5 @@ Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/b
 lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リンク切れ 2023-05-27 確認 | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
 kg8m | 1075 | 4513ECHO | Vim9script・分割 | [リンク](https://github.com/kg8m/dotfiles/blob/master/.vimrc)
 Comamoca | 201 | 4513ECHO | Lua・分割 | [リンク](https://github.com/Comamoca/dotfiles/blob/main/config/nvim/init.lua)
+serna37 | 3564 | 4513ECHO |  | [リンク](https://github.com/serna37/vim/blob/master/.vimrc)
 ... | ... | ... | ... | ...
