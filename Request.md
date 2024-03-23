@@ -30,5 +30,4 @@ lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リン�
 stevearc |  | staticWagomU |  | [リンク](https://github.com/stevearc/dotfiles/blob/master/.config/nvim/init.lua)
 Chris Toomey |  | hokorobi |  | [リンク](https://github.com/christoomey/dotfiles/blob/master/vim/vimrc)
 nekowasabi | | hokorobi | ddu-source-vim-bookmark が気になって dotfiles にたどり着きました。 | [リンク](https://github.com/nekowasabi/dotfiles/blob/main/vim_integrate/init.vim)
-eihigh | 439 | 4513ECHO |  | [リンク](https://github.com/eihigh/dotfiles/blob/master/dot_vimrc)
 ... | ... | ... | ... | ...
