@@ -27,7 +27,6 @@ gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault
 vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/blob/master/vimrc)
 lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リンク切れ 2023-05-27 確認 | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
-stevearc |  | staticWagomU |  | [リンク](https://github.com/stevearc/dotfiles/blob/master/.config/nvim/init.lua)
 Chris Toomey |  | hokorobi |  | [リンク](https://github.com/christoomey/dotfiles/blob/master/vim/vimrc)
 nekowasabi | | hokorobi | ddu-source-vim-bookmark が気になって dotfiles にたどり着きました。 | [リンク](https://github.com/nekowasabi/dotfiles/blob/main/vim_integrate/init.vim)
 ... | ... | ... | ... | ...
