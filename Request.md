@@ -27,5 +27,4 @@ vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://g
 Maxim Kim |  | hokorobi | 分割 | [リンク](https://github.com/habamax/.vim/blob/master/vimrc)
 lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リンク切れ 2023-05-27 確認 | [リンク](https://github.com/lacygoill/config/blob/master/.vim/vimrc)
 Chris Toomey |  | hokorobi |  | [リンク](https://github.com/christoomey/dotfiles/blob/master/vim/vimrc)
-nekowasabi | | hokorobi | ddu-source-vim-bookmark が気になって dotfiles にたどり着きました。 | [リンク](https://github.com/nekowasabi/dotfiles/blob/main/vim_integrate/init.vim)
 ... | ... | ... | ... | ...
