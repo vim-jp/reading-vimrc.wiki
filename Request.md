@@ -29,4 +29,5 @@ lacygoi | 10664 | hokorobi | Vim9 script。コメント量もすごい。リン�
 Chris Toomey |  | hokorobi | [ctrlp-generic](https://github.com/christoomey/ctrlp-generic) author | [リンク](https://github.com/christoomey/dotfiles/blob/master/vim/vimrc)
 mikoto2000 |  | hokorobi |  | [リンク](https://github.com/mikoto2000/dotvim)
 Kota Kato |  | hokorobi | 少な目 | [リンク](https://github.com/kat0h/dotfiles)
+ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/tree/main/nvim)
 ... | ... | ... | ... | ...
