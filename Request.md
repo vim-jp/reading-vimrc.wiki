@@ -31,4 +31,5 @@ mikoto2000 |  | hokorobi |  | [リンク](https://github.com/mikoto2000/dotvim)
 Kota Kato |  | hokorobi | 少な目 | [リンク](https://github.com/kat0h/dotfiles)
 ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/tree/main/nvim)
 yuys13 |  | hokorobi |  | [リンク](https://github.com/yuys13/dotfiles)
+zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
 ... | ... | ... | ... | ...
