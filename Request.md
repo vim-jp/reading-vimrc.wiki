@@ -33,4 +33,5 @@ ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/t
 yuys13 |  | hokorobi |  | [リンク](https://github.com/yuys13/dotfiles)
 zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
 girishji |  | hokorobi | Vim9 script で fuzzy finder や自動補完プラグインを書いている方 | [リンク](https://github.com/girishji/dotfiles/tree/main/vim/.vim)
+Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik/dotfiles/tree/main/private_dot_config)
 ... | ... | ... | ... | ...
