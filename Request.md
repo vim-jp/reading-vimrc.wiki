@@ -30,4 +30,5 @@ ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/t
 zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
 Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik/dotfiles/tree/main/private_dot_config)
 silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。vimrc をもりもり変更中なので少し様子見が良いのかも。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
+monkoose |  | hokorobi |  | [リンク](https://github.com/monkoose/vim-setup)
 ... | ... | ... | ... | ...
