@@ -28,7 +28,7 @@ Chris Toomey |  | hokorobi | [ctrlp-generic](https://github.com/christoomey/ctrl
 Kota Kato |  | hokorobi | 少な目 | [リンク](https://github.com/kat0h/dotfiles)
 ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/tree/main/nvim)
 zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
-Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik/dotfiles/tree/main/private_dot_config)
+Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik/dotfiles/tree/main/dots/config/nvim)
 silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。vimrc をもりもり変更中なので少し様子見が良いのかも。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
 monkoose |  | hokorobi |  | [リンク](https://github.com/monkoose/vim-setup)
 skywind3000 |  | hokorobi |  | [リンク](https://github.com/skywind3000/vim)
