@@ -29,9 +29,9 @@ Kota Kato |  | hokorobi | 少な目 | [リンク](https://github.com/kat0h/dotfi
 ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/tree/main/nvim)
 zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
 Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik/dotfiles/tree/main/dots/config/nvim)
-silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。vimrc をもりもり変更中なので少し様子見が良いのかも。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
+silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
 monkoose |  | hokorobi |  | [リンク](https://github.com/monkoose/vim-setup)
 skywind3000 |  | hokorobi |  | [リンク](https://github.com/skywind3000/vim)
 kennypete (Peter Kenny) |  | hokorobi | Vim9 script | [リンク](https://github.com/kennypete/.vimrc)
-ryugen04 |  | hokorobi | Meguro.vim#32 初参加者 | [リンク](https://github.com/ryugen04/dotfiles/tree/main/.config/nvim)
+ryugen04 |  | hokorobi | Meguro.vim#32 初参加者。nvim | [リンク](https://github.com/ryugen04/dotfiles/tree/main/.config/nvim)
 ... | ... | ... | ... | ...
