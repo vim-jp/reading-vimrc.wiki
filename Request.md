@@ -24,7 +24,6 @@ Pyrohh | | haya14busa | リンク切れ | [リンク](https://github.com/Pyrohh/
 anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.com/anders-dc/dotfiles/blob/master/links/.vim/vimrc)
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
-Chris Toomey |  | hokorobi | [ctrlp-generic](https://github.com/christoomey/ctrlp-generic) author | [リンク](https://github.com/christoomey/dotfiles/blob/master/vim/vimrc)
 Kota Kato |  | hokorobi | 少な目 | [リンク](https://github.com/kat0h/dotfiles)
 ryoppippi |  | hokorobi |  | [リンク](https://github.com/ryoppippi/dotfiles/tree/main/nvim)
 zztkm |  | hokorobi |  | [リンク](https://github.com/zztkm/dotfiles/tree/main/nvim-config)
