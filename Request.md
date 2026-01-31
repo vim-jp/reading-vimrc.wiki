@@ -32,4 +32,5 @@ Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik
 silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
 monkoose |  | hokorobi |  | [リンク](https://github.com/monkoose/vim-setup)
 skywind3000 |  | hokorobi |  | [リンク](https://github.com/skywind3000/vim)
+Mao-Yining | | hokorobi | [undotree.vim](https://github.com/mao-yining/undotree.vim) ( [undotree](https://github.com/mbbill/undotree) の Vim9 script版) の作者 | [リンク](https://github.com/mao-yining/dotfile_vim/tree/main)
 ... | ... | ... | ... | ...
