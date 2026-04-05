@@ -32,4 +32,5 @@ bennyyip (BenYip) | | hokorobi |  | [リンク](https://github.com/bennyyip/dot-
 ashleybaldock (Ashley) |  | hokorobi |  | [リンク](https://github.com/ashleybaldock/dotfiles/tree/master/.vim)
 Yamagi |  | hokorobi | Archived | [リンク](https://github.com/Yamagi/vimrc)
 senioria (Virginia Senioria) |  | hokorobi |  | [リンク](https://github.com/senioria/dotfile/tree/main/vim)
+jclsn |  | hokorobi |  | [リンク](https://github.com/jclsn/vimconfig)
 ... | ... | ... | ... | ...
