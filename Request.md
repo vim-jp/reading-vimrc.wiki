@@ -28,4 +28,8 @@ Hidekazu Ikeno (hydeik) |  | hokorobi |  | [リンク](https://github.com/hydeik
 silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
 skywind3000 |  | hokorobi |  | [リンク](https://github.com/skywind3000/vim)
 Mao-Yining | | hokorobi | [undotree.vim](https://github.com/mao-yining/undotree.vim) ( [undotree](https://github.com/mbbill/undotree) の Vim9 script版) の作者 | [リンク](https://codeberg.org/mao-yining/dotfile_vim)
+bennyyip (BenYip) | | hokorobi |  | [リンク](https://github.com/bennyyip/dot-vim)
+ashleybaldock (Ashley) |  | hokorobi |  | [リンク](https://github.com/ashleybaldock/dotfiles/tree/master/.vim)
+Yamagi |  | hokorobi | Archived | [リンク](https://github.com/Yamagi/vimrc)
+senioria (Virginia Senioria) |  | hokorobi |  | [リンク](https://github.com/senioria/dotfile/tree/main/vim)
 ... | ... | ... | ... | ...
