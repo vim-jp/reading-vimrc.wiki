@@ -33,7 +33,7 @@ ashleybaldock (Ashley) |  | hokorobi |  | [リンク](https://github.com/ashleyb
 Yamagi |  | hokorobi | Archived | [リンク](https://github.com/Yamagi/vimrc)
 senioria (Virginia Senioria) |  | hokorobi |  | [リンク](https://github.com/senioria/dotfile/tree/main/vim)
 jclsn |  | hokorobi |  | [リンク](https://github.com/jclsn/vimconfig)
-happy663 (Toyama Ryuki) |  | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/happy663/dotfiles/tree/main/conf/.config/nvim)
-hypatia-tile (shinokun) |  | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/hypatia-tile/dotfiles/tree/main/.config)
-takeshiD (tkcd) |  | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/takeshiD/dotfiles/tree/main/config/nvim)
+happy663 (Toyama Ryuki) | 11420 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/happy663/dotfiles/tree/main/conf/.config/nvim)
+hypatia-tile (shinokun) | 986 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/hypatia-tile/nvim-config)
+takeshiD (tkcd) | 2634 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/takeshiD/dotfiles/tree/main/config/nvim)
 ... | ... | ... | ... | ...
