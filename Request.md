@@ -15,6 +15,7 @@
     - これは当時参加していない人がいたり、内容が変わっていることも考慮してのものです。
     - 過去に一度読まれた方が、修正・改善した内容を再確認する、勉強としての利用も可能です。
     - 備考欄に **第何回で読まれたか** を記載してもらえると助かります。
+- 行数は [thinc/vim-scouter](https://github.com/thinca/vim-scouter) を使って、 `call setreg('*', Scouter('**/*.lua'))` とか `call setreg('*', Scouter('vimrc')+Scouter('gvimrc')+Scouter('**/*.vim'))` とかで取得できます。
 
 ## リスト
 
