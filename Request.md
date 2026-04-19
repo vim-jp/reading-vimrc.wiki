@@ -26,7 +26,6 @@ anders-dc | 31 | thinca | 分割、リンク切れ | [リンク](https://github.
 gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault/b341d9d1caba3b200d861704899714c5)
 vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 Hidekazu Ikeno (hydeik) | 6808 | hokorobi | nvim | [リンク](https://github.com/hydeik/dotfiles/tree/main/dots/config/nvim)
-silverneko (Chiang, Yi-Yo) |  | hokorobi | [vimcomplete](https://github.com/girishji/vimcomplete) にPRしてた人。 | [リンク](https://github.com/silverneko/dotfiles/blob/master/vim/vimrc)
 Mao-Yining | 45537 | hokorobi | [undotree.vim](https://github.com/mao-yining/undotree.vim) ( [undotree](https://github.com/mbbill/undotree) の Vim9 script版) の作者 | [リンク](https://codeberg.org/mao-yining/dotfile_vim)
 bennyyip (BenYip) | 45058 | hokorobi |  | [リンク](https://github.com/bennyyip/dot-vim)
 ashleybaldock (Ashley) | 8067 | hokorobi |  | [リンク](https://github.com/ashleybaldock/dotfiles/tree/master/.vim)
