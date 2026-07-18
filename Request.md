@@ -27,7 +27,6 @@ gnthibault | 36 | ysaito8015 |  | [リンク](https://gist.github.com/gnthibault
 vigoux | 70 | thinca | リンク切れ 2023-05-28 確認 | [リンク](https://github.com/vigoux/dotfiles/blob/master/neovim/.config/nvim/init.vim)
 Mao-Yining | 45537 | hokorobi | [undotree.vim](https://github.com/mao-yining/undotree.vim) ( [undotree](https://github.com/mbbill/undotree) の Vim9 script版) の作者 | [リンク](https://codeberg.org/mao-yining/dotfile_vim)
 senioria (Virginia Senioria) | 1235 | hokorobi |  | [リンク](https://github.com/senioria/dotfile/tree/main/vim)
-jclsn | 3864 | hokorobi |  | [リンク](https://github.com/jclsn/vimconfig)
 happy663 (Toyama Ryuki) | 11420 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/happy663/dotfiles/tree/main/conf/.config/nvim)
 hypatia-tile (shinokun) | 986 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/hypatia-tile/nvim-config)
 takeshiD (tkcd) | 2634 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/takeshiD/dotfiles/tree/main/config/nvim)
