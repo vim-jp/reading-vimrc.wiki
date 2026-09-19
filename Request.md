@@ -30,5 +30,4 @@ senioria (Virginia Senioria) | 1235 | hokorobi |  | [リンク](https://github.c
 happy663 (Toyama Ryuki) | 11420 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/happy663/dotfiles/tree/main/conf/.config/nvim)
 hypatia-tile (shinokun) | 986 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/hypatia-tile/nvim-config)
 takeshiD (tkcd) | 2634 | hokorobi | nvim, VimConf 談話懇親会参加予定者 | [リンク](https://github.com/takeshiD/dotfiles/tree/main/config/nvim)
-utubo |  | hokorobi | 過去に読まれているけど別物になっている様子 | [リンク](https://github.com/utubo/dotfiles)
 ... | ... | ... | ... | ...
